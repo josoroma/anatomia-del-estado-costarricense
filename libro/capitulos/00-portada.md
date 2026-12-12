@@ -56,4 +56,9 @@ Octava parte: los números
 25. El tamaño del Estado y de su deuda
 26. La corrupción en cifras
 
+Novena parte: los presupuestos con autonomía
+
+27. Quiénes son y cuánto reciben
+28. Qué publican sobre su gasto
+
 Nota sobre los hechos

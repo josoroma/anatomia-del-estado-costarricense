@@ -56,6 +56,11 @@ Octava parte: los números
 25. El tamaño del Estado y de su deuda
 26. La corrupción en cifras
 
+Novena parte: los presupuestos con autonomía
+
+27. Quiénes son y cuánto reciben
+28. Qué publican sobre su gasto
+
 Nota sobre los hechos
 
 ## Prólogo: lo que se ve y lo que no se ve
@@ -832,6 +837,104 @@ La tercera medida es el tiempo, y está en la lámina del capítulo 21: veintici
 
 Lo que los datos no permiten decir es cuánta corrupción hay, ni si hoy es mayor que hace treinta años. No existe una serie que lo mida.
 
+## Novena parte: los presupuestos con autonomía
+
+### 27. Quiénes son y cuánto reciben
+
+Hay instituciones cuyo presupuesto no depende del ministro de turno. Unas tienen un piso en la Constitución. Otras aprueban su propio gasto fuera de la Asamblea. Este capítulo las enumera y mide si su dinero ha subido o bajado. El siguiente revisa qué publican sobre sus salarios.
+
+#### Dos tercios del gasto no pasan por la Asamblea
+
+El presupuesto que discuten los diputados cubre cerca de un tercio del gasto público. Los otros dos tercios, de instituciones autónomas, empresas públicas y municipalidades, los aprueba la Contraloría ([Programa Estado de la Nación](https://repositorio.conare.ac.cr/server/api/core/bitstreams/a20148a6-244a-4645-b4e2-b1596d747d2d/content), [La Nación](https://www.nacion.com/economia/finanzas/proliferacion-de-instituciones-obstaculiza-el-control-del-gasto-publico-en-costa-rica/IYCHTRFHDZHU5F46YDMRCCPBOQ/story/)). Para 2022 la Contraloría tramitó 190 presupuestos del sector descentralizado; unas pocas entidades, como Recope y el Grupo ICE, concentran la mayor parte del monto ([Contraloría](https://cgrfiles.cgr.go.cr/publico/docs_cgr/2022/SIGYD_D/SIGYD_D_2022001431.pdf)).
+
+| Institución | De dónde viene su autonomía | Quién aprueba su presupuesto |
+| --- | --- | --- |
+| Poder Judicial | Artículo 177: no menos del 6 % de los ingresos ordinarios | Asamblea, dentro del presupuesto nacional |
+| Universidades públicas | Artículo 85: el FEES; artículo 78: 8 % del PIB para educación | Cada universidad; la Contraloría |
+| Tribunal Supremo de Elecciones | Órgano constitucional | Asamblea |
+| Asamblea Legislativa | Poder de la República | La propia Asamblea |
+| Contraloría y Defensoría | Órganos auxiliares de la Asamblea | Asamblea |
+| CCSS | Autonomía constitucional y cuotas propias | Su Junta Directiva; la Contraloría |
+| Municipalidades | Autonomía municipal | Cada concejo; la Contraloría |
+| Autónomas y empresas públicas (ICE, INS, Recope, bancos) | Ley de creación e ingresos propios | Su junta directiva; la Contraloría |
+
+#### Los cinco órganos constitucionales
+
+| Título | 2026, millones de colones | Proyecto 2027 | Variación |
+| --- | --- | --- | --- |
+| Poder Judicial | 541.526 | 530.973 | −1,9 % |
+| Tribunal Supremo de Elecciones | 77.366 | 58.532 | −24,3 % |
+| Asamblea Legislativa | 50.115 | 48.985 | −2,3 % |
+| Contraloría General | 21.105 | 21.105 | 0,0 % |
+| Defensoría de los Habitantes | 6.366 | 6.246 | −1,9 % |
+
+Los montos son los del presupuesto ciudadano de Hacienda; el de 2026 incluye las modificaciones hasta agosto ([Hacienda](https://www.hacienda.go.cr/docs/Folleto_Presupuesto_Nacional_2027.pdf)). La caída del TSE sigue a un año electoral. En junio de 2026 Hacienda anunció además un recorte de 5 % a los cinco órganos, unos ₡27.000 millones solo en el Poder Judicial ([Delfino](https://delfino.cr/2026/07/mucho-mas-que-un-recorte-presupuestario)).
+
+#### Poder Judicial: sube en colones, baja como porción
+
+![Columnas del presupuesto del Poder Judicial en miles de millones de colones: 458 en 2021, 471 en 2022, 507 en 2024, 529 en 2025, 540 en 2026 y 531 en el proyecto de 2027.](img/fig-17-judicial-monto.svg)
+
+El presupuesto judicial pasó de ₡470.579 millones en el proyecto de 2022 ([Contraloría](https://sites.google.com/cgr.go.cr/monitoreocgr/2022/it2022/it-ai/monitoreo-it16)) a ₡507.295 millones al cierre de 2024 ([Hacienda](https://www.hacienda.go.cr/docs/MH-DGPN-UAPP-INF-0003-2025-Poder_Judicial.pdf)), ₡528.513 millones en 2025 y ₡539.689 millones en 2026. El proyecto de 2027 le asigna ₡530.973 millones, ₡10.542 millones menos ([Poder Judicial](https://pj.poder-judicial.go.cr/index.php/component/content/article/2581-recorte-y-bloqueo-en-los-presupuestos-del-poder-judicial?catid=8&Itemid=409)).
+
+![Línea del presupuesto del Poder Judicial como porcentaje de los ingresos ordinarios: 7,8 en 2022, 6,5 en 2024, 6,84 en 2025, 6,82 en 2026 y 6,84 en 2027. Una línea punteada marca el mínimo constitucional de 6 por ciento.](img/fig-16-judicial.svg)
+
+Medido como manda la Constitución, bajó: de 7,8 % de los ingresos ordinarios en 2022 a 6,8 % en 2025 ([Doble Check, Radios UCR](https://radios.ucr.ac.cr/-/ingresos-destinados-al-poder-judicial-bajaron-durante-este-gobierno)). Sigue por encima del piso de 6 %. Más del 80 % del presupuesto son remuneraciones, según la propia institución. En el proyecto de 2027 su planilla cuesta ₡429.820 millones; junto con la del MEP supera la de los otros 24 títulos sumados ([Asamblea Legislativa](https://d1qqtien6gys07.cloudfront.net/wp-content/uploads/2026/11/AL-DAPR-INF-022-2026-Informe-Tecnico-Presupuesto-Ordinario-2027.pdf)). El mismo proyecto reduce sus puestos de 14.059 a 13.856 ([El Financiero](https://www.elfinancierocr.com/economia-y-politica/presupuesto-2027-poder-ejecutivo-crece-en-684/V2Q6UFL2XVFJRMU745YG2EQ7TY/story/)).
+
+#### Universidades: creció hasta 2017 y desde entonces pierde peso
+
+![Línea del FEES como porcentaje del PIB: 1,36 en 2015, 1,49 en 2017, 1,38 en 2018, 1,29 en 2020, 1,14 en 2025 y 1,09 proyectado para 2026.](img/fig-15-fees.svg)
+
+El FEES financia a las universidades públicas. Fue de ₡410.488 millones en 2015, ₡496.267 millones en 2018 y ₡474.582 millones en 2020 ([Conare](https://siesue.conare.ac.cr/distribucion/)). Para 2025 fue de ₡587.609 millones ([Conare](https://www.conare.ac.cr/universidades-publicas-demuestran-tecnicamente-que-desde-el-2017-la-tendencia-del-fees-con-respecto-al-pib-es-hacia-la-baja-y-solicitan-un-crecimiento-de-25-para-el-presupuesto-2026/)) y para 2026, de ₡593.484 millones, monto que el proyecto de 2027 repite ([TEC](https://www.tec.ac.cr/fees)).
+
+Las dos lecturas son ciertas. Entre 2014 y 2017 el fondo creció entre 7 % y 14 % al año, muy por encima de la inflación ([La República](https://www.larepublica.net/noticia/fees-ha-crecido-en-10-anos-casi-el-triple-que-la-inflacion)). Su peso dentro del gasto en educación subió de 18 % en 2014 a 21,4 % en 2026 ([La República](https://www.larepublica.net/noticia/laura-fernandez-condiciona-aumento-en-el-fees-a-que-se-baje-presupuesto-de-la-ucr-y-la-una)). Pero frente a la economía alcanzó su máximo en 2017, con 1,49 % del PIB, y se proyecta en 1,09 % para 2026 ([UNA](https://www.unacomunica.una.ac.cr/index.php/octubre-2025/6387-una-reafirma-compromiso-con-distribucion-equitativa-del-fees)).
+
+#### Lo que no se pudo graficar
+
+No se encontraron series de varios años para el TSE, la Asamblea, la Contraloría, la Defensoría, la CCSS ni las municipalidades. Para esas instituciones el capítulo solo da la comparación de 2026 con 2027.
+
+### 28. Qué publican sobre su gasto
+
+La autonomía presupuestaria no exime de rendir cuentas. Este capítulo revisa dos cosas: cuánta información publican estas instituciones y qué muestran los datos de salarios que sí son públicos.
+
+![Columnas del Índice de Transparencia del Sector Público: Poder Judicial 100, UCR 96,81, UNA 91,36, Asamblea Legislativa 90,46, Contraloría 86,86 y promedio de 105 instituciones 56,92.](img/fig-18-transparencia.svg)
+
+#### Lo que mide el índice de transparencia
+
+La Defensoría y el CICAP de la UCR evalúan desde 2015 lo que cada institución publica en su sitio web. En una de las mediciones el Poder Judicial obtuvo 100; la UCR, 96,81; la UNA, 91,36; la Asamblea Legislativa, 90,46, y la Contraloría, 86,86 ([CICAP-UCR](https://cicap.ucr.ac.cr/indice-de-transparencia-de-las-instituciones-publicas/)). En 2020 el Poder Judicial volvió a quedar primero, con 98,95 ([Defensoría](https://www.dhr.go.cr/Red_de_transparencia/indice_transparencia/resultados_itsp/2021/Informe_ITSP_2020_version_final.pdf)).
+
+El promedio general es mucho menor. Las 105 instituciones evaluadas desde el inicio pasaron de 32,24 en 2015 a 56,92 en 2019 ([Defensoría](https://dhr.go.cr/images/foro-anual/foro-anual-ano-2019/informe_itsp_2019.pdf)). Las municipalidades son el grupo más bajo: solo 4 de 85 superaron los 70 puntos en una medición ([Semanario Universidad](https://semanariouniversidad.com/?p=163529)). La versión nueva del índice, aplicada a 100 instituciones a finales de 2025, dio un promedio de 44,8 y concluyó que se publica más, pero la información es difícil de ubicar y está desactualizada ([El Mundo](https://elmundo.cr/costa-rica/instituciones-publicas-mejoran-en-publicacion-de-informacion-pero-fallan-en-accesibilidad-y-actualizacion/), [Defensoría](https://dhr.go.cr/informacion_relevante/comunicados/2026/mayo/030_Instituciones_publicas_publican_mas_pero_informacion_dificil_ubicar_desactualizada.pdf)).
+
+Una advertencia: la UCR es a la vez evaluadora y evaluada. Y el índice mide si el dato está en la web, no si el gasto es razonable.
+
+#### Lo que muestran las planillas
+
+Los salarios públicos se conocen sobre todo por solicitudes de la prensa. En 2021 La Nación analizó 37 planillas y encontró unos 2.200 funcionarios que ganaban más que el presidente de la República, con sueldos de ₡4,8 millones a ₡18 millones: médicos, profesores universitarios, magistrados, funcionarios bancarios y alcaldes ([La Nación](https://www.nacion.com/el-pais/politica/2200-funcionarios-publicos-ganan-mas-que-el/7RXPB2TASJDSVBLV7JQ5HZSISY/story/)). La CCSS y la UCR concentraban la mayor cantidad de salarios superiores a ₡4 millones. En la UCR eran 306 personas, el 3 % de la planilla, con un máximo de ₡9,4 millones ([La Nación](https://www.nacion.com/data/ccss-y-ucr-concentran-los-salarios-publicos-mas/7ANTYIN7RVFLPEKWAC72ND4YNA/story/)).
+
+Un análisis posterior contó casi 32.000 funcionarios con más de ₡2 millones. El 43 % trabajaba en la CCSS y el 12 % en el Poder Judicial; la UCR, el ICE y el MEP tenían 6 % cada uno ([La Nación](https://www.nacion.com/data/32000-funcionarios-publicos-ganan-mas-de-2/BYD632C7N5FBFNRK7JE2VTHEWU/story/)).
+
+| Institución | Qué se sabe | Fuente del dato |
+| --- | --- | --- |
+| Poder Judicial | Escala de salario global publicada: magistrado, ₡4,86 millones; presidente de la Corte, ₡5,38 millones | Documento de su oficina de Gestión Humana |
+| Poder Judicial | Salarios netos de magistrados de ₡3,63 millones a ₡6 millones | Datos entregados a El Financiero |
+| UCR | 306 salarios sobre ₡4 millones en 2021 | Planilla analizada por La Nación |
+| CCSS | El salario más alto del Estado en 2021: ₡18 millones | Planilla analizada por La Nación |
+| Municipalidades | Alcaldes entre quienes superan el salario presidencial | Planillas analizadas por La Nación |
+
+La escala judicial está en un documento público ([Poder Judicial](https://gestionhumana.poder-judicial.go.cr/images/empleo/acuerdos/salario-global-definitivo-oficio-n-4310-2024.pdf)). El caso del presidente de la Corte muestra cómo se arma un salario compuesto: ₡6,05 millones líquidos, con 58 anualidades, 94 puntos de carrera profesional, prohibición y otros sobresueldos ([El Financiero](https://www.elfinancierocr.com/economia-y-politica/cuanto-ganan-los-magistrados-y-el-fiscal-general/T52GAF5JLJDVBE2KKOZDXXMLQI/story/)).
+
+#### La autonomía como regla salarial
+
+Desde marzo de 2023 la Ley Marco de Empleo Público sustituye el salario compuesto por un salario global. Por su autonomía, las universidades pudieron quedar fuera del régimen del Ejecutivo y definir su propia escala. La Contraloría revisó el reglamento salarial académico de la UCR, encontró irregularidades en ocho formas habilitadas para pasar al salario global y le ordenó ajustarlo a la ley ([Semanario Universidad](https://semanariouniversidad.com/?p=381314)). El capítulo 10 enumera los pluses universitarios.
+
+#### Lo que estos datos permiten decir
+
+1. Las instituciones con autonomía más grande son también las mejor calificadas en transparencia web.
+2. Sus presupuestos no crecen sin freno: el judicial y el universitario pierden peso desde 2022 y 2017.
+3. Los salarios más altos del Estado se concentran en la CCSS, las universidades y el Poder Judicial.
+4. El detalle por persona, con cada plus, se conoce por solicitudes de la prensa más que por publicación propia.
+
+Si eso constituye un privilegio es un juicio del lector. Quienes defienden estos regímenes señalan que la autonomía protege a jueces, universidades y órganos de control de la presión del gobierno de turno, y que sus presupuestos llevan años de recortes. Quienes los critican señalan que más del 80 % del presupuesto judicial es planilla y que la autonomía se ha usado para fijar reglas salariales propias.
+
 ## Nota sobre los hechos
 
 Cada cifra lleva su enlace en el párrafo donde aparece. Las consultas se hicieron entre el 11 y el 12 de diciembre de 2026.
@@ -843,6 +946,7 @@ Cada cifra lleva su enlace en el párrafo donde aparece. Las consultas se hicier
 - **Lista incompleta.** El capítulo 22 reúne dieciséis casos documentados, no todos los que existen. Faltan, por no haberse verificado, Bancrédito, Aviación Civil, el Fondo de Emergencias, Yanber y Aldesa, entre otros. No se encontró ninguna condena por corrupción contra un sindicato o su dirigencia.
 - **Montos en disputa.** El préstamo finlandés aparece como US$32 millones o US$39,5 millones; el crédito del BCR, como más de US$30 millones o más de US$40 millones.
 - **Gráficos.** Usan solo los años con dato publicado; no se interpolaron valores. La deuda de 2018 varía de 51,6 % a 53,6 % del PIB según la fuente. Los años del gráfico de duración se cuentan desde que el caso se hizo público hasta su cierre, o hasta diciembre de 2026 si sigue abierto. Las cifras de la Fiscalía de 2026 cubren de enero a noviembre.
+- **Presupuestos con autonomía.** Las series del Poder Judicial mezclan proyectos de ley, presupuestos ajustados y cierres de año, según lo que había publicado. El dato de 2021 se obtuvo restando al de 2022 el aumento que informó la Contraloría. No se encontraron series de varios años para el TSE, la Asamblea, la Contraloría, la Defensoría, la CCSS ni las municipalidades. La tabla de transparencia del CICAP no indica su año; por la nota del Poder Judicial corresponde a la medición de 2019. Los análisis de planillas son de 2021 y años cercanos.
 - **Los 260 incentivos.** El informe de la Contraloría que los enumera no pudo abrirse. El libro nombra más de cien conceptos por otras vías y no afirma que sean los mismos 260. Las fuentes cuentan distinto: 21 o 52 en la CCSS, 5 u 88 en el MEP, 24 o 27 en el INS, según se cuenten tipos o variantes.
 - **Inventarios antiguos.** El conteo de 260 y el de 153 destinos son de 2018; los pluses del Poder Judicial, de 2018; los recargos del MEP, de 2017; las terceras pensiones, de 2022. Varios porcentajes se convirtieron en montos fijos con la Ley 9635, y varias cláusulas de convenciones ya fueron anuladas; se listan para mostrar qué se otorgó y dónde.
 - **Sin confirmar a diciembre de 2026.** El estado de los expedientes 25.797 (exoneraciones), 21.824 (terceras pensiones) y 24.786 (tope a pensiones), y la sentencia de fondo sobre el arroz.

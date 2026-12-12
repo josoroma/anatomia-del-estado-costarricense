@@ -757,10 +757,40 @@ def fig14():
              "Causas ingresadas a la FAPTA", "expedientes por año · Fiscalía Adjunta de Probidad, Transparencia y Anticorrupción", signo=False)
 
 
+def fig15():
+    """FEES como % del PIB."""
+    puntos = [(2015, 1.36, "2015"), (2017, 1.49, "2017"), (2018, 1.38, "2018"), (2020, 1.29, "2020"),
+              (2025, 1.14, "2025"), (2026, 1.09, "2026")]
+    linea("fig-15-fees.svg", 15, "el FEES frente al tamaño de la economía", puntos, 0.8, 1.6, [0.8, 1.0, 1.2, 1.4, 1.6],
+          "Fondo Especial para la Educación Superior", "porcentaje del PIB · Conare · 2026 es proyección", t0=2014.4, t1=2026.6, rojo_desde=4)
+
+
+def fig16():
+    """Presupuesto del Poder Judicial como % de los ingresos."""
+    puntos = [(2022, 7.8, "2022"), (2024, 6.5, "2024"), (2025, 6.84, "2025"), (2026, 6.82, "2026"), (2027, 6.84, "2027")]
+    linea("fig-16-judicial.svg", 16, "el Poder Judicial frente a su piso constitucional", puntos, 5, 8.5, [5, 6, 7, 8],
+          "Presupuesto del Poder Judicial", "porcentaje de los ingresos ordinarios · Poder Judicial y Doble Check",
+          marca=(6, "mínimo constitucional: 6 %"), t0=2021.5, t1=2027.5)
+
+
+def fig17():
+    """Presupuesto del Poder Judicial en miles de millones de colones."""
+    columnas("fig-17-judicial-monto.svg", 17, "en colones sube hasta 2026 y baja en 2027",
+             [("2021", 458), ("2022", 471), ("2024", 507), ("2025", 529), ("2026", 540), ("2027", 531)], 0, 600, [0, 200, 400, 600],
+             "Presupuesto del Poder Judicial", "miles de millones de colones corrientes · 2027 es el proyecto de ley", signo=False)
+
+
+def fig18():
+    """Índice de Transparencia del Sector Público, medición de 2019."""
+    columnas("fig-18-transparencia.svg", 18, "transparencia en sitios web: nota sobre 100",
+             [("Poder Judicial", 100), ("UCR", 96.81), ("UNA", 91.36), ("Asamblea", 90.46), ("Contraloría", 86.86), ("promedio", 56.92)],
+             0, 110, [0, 25, 50, 75, 100], "Índice de Transparencia del Sector Público", "medición de 2019 · Defensoría y CICAP-UCR", signo=False)
+
+
 if __name__ == "__main__":
     portada()
     logo()
     josoroma()
-    for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08, fig09, fig10, fig11, fig12, fig13, fig14):
+    for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08, fig09, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18):
         f()
     print(f"{len(list(OUT.glob('*.svg')))} archivos SVG en {OUT}")

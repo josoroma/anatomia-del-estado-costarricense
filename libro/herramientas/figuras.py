@@ -622,10 +622,145 @@ def josoroma():
         (OUT / nombre).write_text(doc(modo), encoding="utf-8")
 
 
+# ── láminas de datos (partes sexta a octava) ────────────────────────────────
+
+HALO = 'stroke="var(--papel0)" stroke-width="6" paint-order="stroke" stroke-linejoin="round"'
+
+
+def fig09():
+    """Años entre el inicio de cada caso y su cierre (o diciembre de 2026 si sigue abierto)."""
+    datos = [("Reaseguros", 25, "tinta"), ("Crucitas", 15, "tinta"), ("Trocha", 14, "rojo"), ("Alcatel", 12, "tinta"),
+             ("Soresco", 10, "tinta"), ("Cemento", 9, "rojo"), ("Fischel", 7, "gris"), ("Anglo", 7, "gris"),
+             ("Cochinilla", 5, "rojo")]
+    barras("fig-09-duracion.svg", 9, "años de proceso en nueve casos", datos, 9.5,
+           [("gris", "terminó en condena"), ("tinta", "absolutoria o cierre sin condena"), ("rojo", "sin sentencia a 2026")],
+           paso=60)
+
+
+def linea(nombre, numero, pie, puntos, ymin, ymax, pasos, titulo, sub, marca=None, sufijo="", t0=None, t1=None, rojo_desde=None):
+    """Gráfico de línea plano. puntos: (x, valor, etiqueta_x)."""
+    x0, x1, y0, y1 = 130, 1090, 560, 170
+    t0 = puntos[0][0] if t0 is None else t0
+    t1 = puntos[-1][0] if t1 is None else t1
+    fx = lambda t: x0 + (t - t0) / (t1 - t0) * (x1 - x0)
+    fy = lambda v: y0 - (v - ymin) / (ymax - ymin) * (y0 - y1)
+    c = [texto(80, 84, titulo, 30, TINTA, 700, fuente=SANS), texto(80, 116, sub, 17, GRIS)]
+    for v in pasos:
+        c.append(f'<line x1="{x0}" y1="{n(fy(v))}" x2="{x1}" y2="{n(fy(v))}" stroke="var(--borde)" stroke-width="1.2"/>')
+        c.append(texto(x0 - 14, fy(v) + 6, f"{v:g}".replace(".", ",") + sufijo, 15, GRIS, 500, "end"))
+    if marca:
+        v, s = marca
+        c.append(f'<line class="a marcha" style="--t:2.4s;animation-direction:normal;animation-timing-function:linear" x1="{x0}" y1="{n(fy(v))}" x2="{x1}" y2="{n(fy(v))}" stroke="{ROJO}" stroke-width="2" stroke-dasharray="8 6"/>')
+        c.append(texto(x0 + 12, fy(v) - 10, s, 15, ROJO, 600, "start", extra=HALO))
+    ps = [(fx(q[0]), fy(q[1])) for q in puntos]
+    largo = sum(((ps[i + 1][0] - ps[i][0]) ** 2 + (ps[i + 1][1] - ps[i][1]) ** 2) ** .5 for i in range(len(ps) - 1))
+    area = f"M{n(ps[0][0])} {y0} " + " ".join(f"L{n(x)} {n(y)}" for x, y in ps) + f" L{n(ps[-1][0])} {y0} Z"
+    c.append(f'<path d="{area}" fill="{TINTA}" opacity=".07"/>')
+    c.append(f'<polyline class="traza" points="{pts(ps)}" fill="none" stroke="{TINTA}" stroke-width="3.4" '
+             f'stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="{n(largo)}" stroke-dashoffset="{n(largo)}"/>')
+    for i, ((x, y), (t, v, etq)) in enumerate(zip(ps, [q[:3] for q in puntos])):
+        vivo = rojo_desde is not None and i >= rojo_desde
+        color = ROJO if vivo else TINTA
+        punto = f'<circle cx="{n(x)}" cy="{n(y)}" r="6.5" fill="var(--papel0)" stroke="{color}" stroke-width="3"/>'
+        c.append(anim(punto, "pulso", o=".35", t="1.6s", d=f"-{i * .2:.1f}s") if vivo else punto)
+        pos = puntos[i][3] if len(puntos[i]) > 3 else ("a" if (i % 2 == 0 or len(puntos) <= 10) else "b")
+        if pos != "n":
+            c.append(texto(x, y - 16 if pos == "a" else y + 30, f"{v:g}".replace(".", ",") + sufijo, 16, color, 700, "middle", extra=HALO))
+        if etq:
+            c.append(texto(x, y0 + 32, etq, 15, GRIS, 500, "middle"))
+    c.append(f'<line x1="{x0}" y1="{y0}" x2="{x1}" y2="{y0}" stroke="{TINTA}" stroke-width="2"/>')
+    css = (f".traza{{animation:traza 2.6s cubic-bezier(0.32,0.72,0,1) forwards}}"
+           f"@keyframes traza{{to{{stroke-dashoffset:0}}}}"
+           f"@media (prefers-reduced-motion:reduce){{.traza{{animation:none;stroke-dashoffset:0}}}}")
+    lamina(nombre, numero, pie, "".join(c), css)
+
+
+def fig10():
+    """Deuda del Gobierno Central como % del PIB."""
+    puntos = [(1998, 32.5, "1998"), (2002, 41.0, "2002"), (2006, 33.2, "2006"), (2008, 24.1, "2008"),
+              (2018, 51.6, "2018"), (2021, 68.0, "2021", "a"), (2022, 63.0, "", "n"), (2023, 61.1, "2023", "b"),
+              (2024.9, 59.9, "", "n"), (2026.6, 61.1, "2026", "a")]
+    linea("fig-10-deuda.svg", 10, "deuda del Gobierno Central, 1998 a 2026", puntos, 0, 80, [0, 20, 40, 60, 80],
+          "Deuda del Gobierno Central", "porcentaje del PIB · Hacienda y Asamblea Legislativa", marca=(60, "límite de la regla fiscal: 60 %"),
+          sufijo="", t0=1997, t1=2027.4, rojo_desde=5)
+
+
+def columnas(nombre, numero, pie, datos, vmin, vmax, pasos, titulo, sub, sufijo="", signo=True):
+    """Columnas planas con valores positivos y negativos. datos: (etiqueta, valor)."""
+    x0, x1, y0, y1 = 130, 1090, 580, 170
+    fy = lambda v: y0 - (v - vmin) / (vmax - vmin) * (y0 - y1)
+    c = [texto(80, 84, titulo, 30, TINTA, 700, fuente=SANS), texto(80, 116, sub, 17, GRIS)]
+    for v in pasos:
+        c.append(f'<line x1="{x0}" y1="{n(fy(v))}" x2="{x1}" y2="{n(fy(v))}" stroke="var(--borde)" stroke-width="1.2"/>')
+        c.append(texto(x0 - 14, fy(v) + 6, f"{v:g}".replace(".", ",") + sufijo, 15, GRIS, 500, "end"))
+    ancho = (x1 - x0) / len(datos)
+    for i, (etq, v) in enumerate(datos):
+        cx = x0 + ancho * (i + .5)
+        a, b = sorted((fy(0), fy(v)))
+        color = ROJO if v < 0 else TINTA
+        barra = (f'<rect x="{n(cx - 46)}" y="{n(a)}" width="92" height="{n(max(b - a, 2))}" rx="8" fill="{color}" '
+                 f'style="transform-origin:{n(cx)}px {n(fy(0))}px;animation-delay:{i * .12:.2f}s" class="crece"/>')
+        c.append(barra)
+        c.append(texto(cx, (b + 26) if v < 0 else (a - 12), ("+" if v > 0 and signo else "") + f"{v:g}".replace(".", ",").replace("-", "−") + sufijo, 18, color, 700, "middle", extra=HALO))
+        c.append(texto(cx, (fy(0) - 12) if v < 0 else (fy(0) + 26), etq, 16, GRIS, 500, "middle"))
+    c.append(f'<line x1="{x0}" y1="{n(fy(0))}" x2="{x1}" y2="{n(fy(0))}" stroke="{TINTA}" stroke-width="2"/>')
+    css = (".crece{animation:crece .9s cubic-bezier(0.32,0.72,0,1) both}@keyframes crece{from{transform:scaleY(0)}}"
+           "@media (prefers-reduced-motion:reduce){.crece{animation:none}}")
+    lamina(nombre, numero, pie, "".join(c), css)
+
+
+def fig11():
+    """Balance financiero del Gobierno Central, % del PIB."""
+    columnas("fig-11-balance.svg", 11, "de superávit en 2008 al mayor déficit desde 1980",
+             [("2008", 0.2), ("2018", -5.9), ("2019", -6.96), ("2021", -5.0), ("2022", -2.5)], -8, 1, [0, -2, -4, -6, -8],
+             "Balance financiero del Gobierno Central", "porcentaje del PIB · años con dato publicado")
+
+
+def fig12():
+    """Tres pares antes y después."""
+    grupos = [("deuda del Gobierno Central", "% del PIB", [("2008", 24.1), ("2026", 61.1)], 70, True),
+              ("deuda del Estado con la CCSS", "billones de colones", [("2020", 2.0), ("2026", 4.67)], 5.4, True),
+              ("remuneraciones públicas", "% del PIB", [("2016", 18.0), ("2024", 13.4)], 20.6, False)]
+    c = [texto(80, 84, "Lo que creció y lo que bajó", 30, TINTA, 700, fuente=SANS), texto(80, 116, "tres medidas, antes y después", 17, GRIS)]
+    base, alto = 560, 330
+    for g, (nom, uni, pares, tope, sube) in enumerate(grupos):
+        gx = 110 + g * 340
+        c.append(texto(gx + 130, 176, nom, 17, TINTA, 600, "middle"))
+        c.append(texto(gx + 130, 198, uni, 14, GRIS, 500, "middle"))
+        for j, (etq, v) in enumerate(pares):
+            x = gx + 30 + j * 120
+            h = v / tope * alto
+            color = (ROJO if sube else TINTA) if j else GRIS
+            c.append(f'<rect x="{x}" y="{n(base - h)}" width="88" height="{n(h)}" rx="8" fill="{color}" class="crece" '
+                     f'style="transform-origin:{x + 44}px {base}px;animation-delay:{(g * 2 + j) * .12:.2f}s"/>')
+            c.append(texto(x + 44, base - h - 12, f"{v:g}".replace(".", ","), 20, color if j else TINTA, 700, "middle", extra=HALO))
+            c.append(texto(x + 44, base + 28, etq, 16, GRIS, 500, "middle"))
+        c.append(f'<line x1="{gx}" y1="{base}" x2="{gx + 260}" y2="{base}" stroke="{TINTA}" stroke-width="2"/>')
+    css = (".crece{animation:crece .9s cubic-bezier(0.32,0.72,0,1) both}@keyframes crece{from{transform:scaleY(0)}}"
+           "@media (prefers-reduced-motion:reduce){.crece{animation:none}}")
+    lamina("fig-12-pares.svg", 12, "crecen las obligaciones; baja la planilla", "".join(c), css)
+
+
+def fig13():
+    """Índice de Percepción de la Corrupción, Costa Rica."""
+    vals = [54, 53, 54, 55, 58, 59, 56, 56, 57, 58, 54, 55, 58, 56]
+    puntos = [(2012 + i, v, str(2012 + i) if i % 2 == 0 or i == 13 else "") for i, v in enumerate(vals)]
+    linea("fig-13-ipc.svg", 13, "percepción de la corrupción, 2012 a 2025", puntos, 50, 62, [50, 54, 58, 62],
+          "Índice de Percepción de la Corrupción", "0 = muy corrupto · 100 = muy limpio · Transparencia Internacional",
+          marca=(60, "nunca superó los 60 puntos"), t0=2011.4, t1=2025.6)
+
+
+def fig14():
+    """Causas ingresadas a la Fiscalía Anticorrupción."""
+    columnas("fig-14-fapta.svg", 14, "causas que entran a la Fiscalía Anticorrupción",
+             [("2023", 1537), ("2024", 1504), ("2025", 1589), ("ene–nov 2026", 2010)], 0, 2400, [0, 600, 1200, 1800, 2400],
+             "Causas ingresadas a la FAPTA", "expedientes por año · Fiscalía Adjunta de Probidad, Transparencia y Anticorrupción", signo=False)
+
+
 if __name__ == "__main__":
     portada()
     logo()
     josoroma()
-    for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08):
+    for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08, fig09, fig10, fig11, fig12, fig13, fig14):
         f()
     print(f"{len(list(OUT.glob('*.svg')))} archivos SVG en {OUT}")

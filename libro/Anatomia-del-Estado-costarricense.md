@@ -39,6 +39,23 @@ Quinta parte: la mecánica
 
 18. Cómo se crean y por qué duran
 
+Sexta parte: corrupción jurídica
+
+19. Diez escenarios, diez expedientes
+20. Los expedientes, uno por uno
+21. Lo que falló en cada uno
+
+Séptima parte: chorizos
+
+22. Tres décadas de casos
+23. Quiénes: por cargo
+24. Lo que nunca resultó
+
+Octava parte: los números
+
+25. El tamaño del Estado y de su deuda
+26. La corrupción en cifras
+
 Nota sobre los hechos
 
 ## Prólogo: lo que se ve y lo que no se ve
@@ -532,15 +549,304 @@ Los hechos descritos comparten una estructura:
 
 Ningún presupuesto se evalúa bien mirando solo a quien recibe. Hay que mirar también a quien paga, y seguir el efecto más allá del primer año y del primer grupo beneficiado.
 
+## Sexta parte: corrupción jurídica
+
+### 19. Diez escenarios, diez expedientes
+
+El ensayo [Anatomía jurídica de la corrupción](https://www.josoroma.com/anatomia-juridica-de-la-corrupcion) describe diez escenarios sin nombres: un permiso minero que prescribe, una obra de emergencia, un pago irregular que se concilia, un testigo colaborador cuya prueba se cae. Su tesis es que la impunidad es sobre todo una falla de método, de plazo, de tipo penal y de prueba.
+
+Cada escenario coincide con un expediente costarricense real. Esta parte les pone nombre, fecha, monto y desenlace. La correspondencia es de este libro, no del ensayo.
+
+Una regla de lectura vale para esta parte y la siguiente. Estar imputado, acusado o investigado no es estar condenado. Donde un tribunal absolvió o sobreseyó, el texto lo dice con la misma claridad que donde condenó.
+
+| Escenario del ensayo | Expediente real | Años | Desenlace |
+| --- | --- | --- | --- |
+| 1. Permiso minero y prescripción | Crucitas | 2008 a 2023 | Expresidente sobreseído por prescripción; exministro condenado en 2015 y absuelto en 2023 |
+| 2. Obra de emergencia y jerarcas | La Trocha (Ruta 1856) | 2012 a hoy | 48 sobreseídos, entre ellos la expresidenta; 13 en juicio desde 2025, sin sentencia |
+| 3. Contratistas, pagos y trazabilidad | Cochinilla | 2021 a hoy | Dos acusaciones contra 12 personas; 67 más en investigación |
+| 4. Pago irregular y conciliación | Adelanto del Conavi a H Solís | 2011 a 2021 | Conciliación por ₡163 millones, sin juicio |
+| 5. Emergencia crediticia | Cementazo: créditos del BCR y del Banco Popular | 2017 a hoy | Sin sentencia; un juicio se movió a 2029 |
+| 6. Mensajes políticos y absolutoria | Cementazo: diputados y magistrado | 2017 a 2025 | Causa contra diputados desestimada; exmagistrado destituido y luego absuelto de tráfico de influencias |
+| 7. Empresa mixta: fracaso o delito | Soresco, la refinería con China | 2012 a 2022 | Imputados sobreseídos |
+| 8. Testigo colaborador y prueba contaminada | ICE-Alcatel | 2004 a 2016 | Expresidente condenado en 2011 y absuelto en 2012 y 2015 |
+| 9. Consultoría internacional | Pagos ligados a Alcatel a un expresidente | 2004 a 2007 | Investigación desestimada por la Fiscalía |
+| 10. Reaseguros, peculado y fondos públicos | Reaseguros del INS | 2001 a 2026 | Absolutoria de todos; el Estado, condenado a pagar US$7,1 millones; hay apelaciones |
+
+### 20. Los expedientes, uno por uno
+
+#### Crucitas: el decreto, la condena anulada y la prescripción
+
+En 2008 el presidente Óscar Arias y su ministro de Ambiente, Roberto Dobles, firmaron el decreto que declaró de interés público y conveniencia nacional el proyecto minero de Industrias Infinito en Cutris de San Carlos. Un tribunal contencioso concluyó después que ambos habían ignorado los procedimientos para emitirlo ([Delfino](https://delfino.cr/2019/10/prescripcion-salva-por-segunda-vez-a-oscar-arias-de-ir-juicio-por-caso-crucitas)).
+
+Arias fue acusado de dos delitos de prevaricato y uno de cohecho impropio. En febrero de 2019 el Juzgado Penal de Hacienda dictó sobreseimiento definitivo por prescripción ([La Nación](https://www.nacion.com/sucesos/judiciales/juzgado-sobresee-a-oscar-arias-en-caso-crucitas/FY6ZCID4OFHD7GDJ3IDOVTAPZI/story/)). La Fiscalía apeló, el fallo se anuló, y ese mismo año un segundo sobreseimiento quedó en firme ([El Observador](https://observador.cr/noticia/en-firme-tribunal-ratifica-sobreseimiento-de-oscar-arias-por-caso-crucitas/)). Ningún tribunal se pronunció sobre el fondo. Según Semanario Universidad, la Fiscalía reabrió el caso cuando ya habían pasado los seis años del plazo ([Semanario Universidad](https://semanariouniversidad.com/ultima-hora/por-que-dobles-si-y-arias-no-preguntas-y-respuestas-sobre-el-estado-del-caso-crucitas/)).
+
+Dobles fue condenado en 2015; un tribunal de apelación ordenó repetir el juicio ([CRHoy](https://crhoy.com/nacionales/va-de-nuevo-juicio-por-caso-crucitas-inicia-este-lunes/)). En noviembre de 2023 el Tribunal Penal de Goicoechea lo absolvió junto con otros seis funcionarios, quince años después de la firma ([La Nación](https://www.nacion.com/sucesos/judiciales/exministro-de-ambiente-roberto-dobles-absuelto-en/NH73SVCQPFARJF2PKZSQDJQGBI/story/)).
+
+#### La Trocha: catorce años sin sentencia
+
+Tras la incursión nicaragüense en isla Calero, el Gobierno construyó un camino fronterizo paralelo al río San Juan. La obra empezó en diciembre de 2010 y se paralizó en mayo de 2012, cuando la propia presidenta Laura Chinchilla denunció que funcionarios del Conavi habrían recibido dádivas de empresarios ([La Nación](https://www.nacion.com/sucesos/judiciales/laura-chinchilla-y-jorge-chavarria-sobreseidos-de/XOHGSWB77JHG5KLMJBIUHNRSUY/story/)).
+
+El Juzgado Penal de Hacienda sobreseyó a 48 investigados, entre ellos Chinchilla, el exvicepresidente Luis Liberman, el exministro del MOPT Francisco Jiménez y el exfiscal general Jorge Chavarría ([Delfino](https://www.delfino.cr/2019/01/juzgado-exonera-a-48-investigados-por-caso-la-trocha)). La Fiscalía había acusado en 2017 a otras 26 personas. La mitad acordó medidas alternas. Las facturas cuestionadas sumaban ₡1.234 millones, de los que el Conavi llegó a pagar ₡639 millones ([El Observador](https://observador.cr/tribunal-definira-fecha-de-juicio-por-caso-de-la-trocha-mitad-de-imputados-acordaron-medida-alterna/)).
+
+El juicio contra 13 personas empezó el 30 de junio de 2025, trece años después del escándalo ([La Nación](https://www.nacion.com/sucesos/escandalos-en-la-funcion-publica-cumplen-hasta-13/OXYLDK6BKNBQBACSO46T62GBFU/story/)). A finales de 2026 había terminado la etapa de testigos y seguía sin sentencia; la Fiscalía atribuye a los acusados más de 500 hechos ([Teletica](https://www.teletica.com/nacional/juicio-por-caso-de-la-trocha-entra-en-su-recta-final_421789)).
+
+#### Cochinilla: dos constructoras y cinco años de investigación
+
+En junio de 2021 el OIJ allanó el Conavi. Entre los detenidos estaban Carlos Cerdas, de la constructora MECO, y Mélida Solís, de H Solís. Las dos empresas se habían adjudicado el 64 % del dinero del Conavi para obra pública desde 2015, unos ₡237.000 millones ([La Nación](https://www.nacion.com/el-pais/politica/expediente-del-caso-cochinilla-todo-lo-que-sabemos/XNZ4RFNWWVEKJN2BYTYE2ATLEU/story/)).
+
+En abril de 2024 la Fiscalía presentó dos acusaciones contra 12 personas por presuntas dádivas a funcionarios; otras 67 seguían investigadas en la causa principal ([El Observador](https://observador.cr/caso-cochinilla-acusan-a-primeros-12-sospechosos-y-67-siguen-investigados-en-causa-principal/)). En octubre de 2026 un tribunal declaró inadmisibles las apelaciones de las defensas, y la Procuraduría advirtió sobre tácticas dilatorias ([Delfino](https://delfino.cr/2026/10/tribunal-declara-inadmisibles-apelaciones-en-caso-cochinilla-tras-anos-de-retrasos)). No hay sentencia, y los imputados conservan la presunción de inocencia.
+
+#### El adelanto de ₡1.000 millones y la conciliación
+
+En diciembre de 2011 el Conavi pagó por adelantado casi ₡1.000 millones a H Solís por obras que terminaron en 2013. El Estado recuperó el dinero 18 meses después. En 2021 Mélida Solís pagó ₡163 millones y evitó el juicio ([La Nación](https://www.nacion.com/sucesos/judiciales/melida-solis-pagara-multa-de-163-millones-para/OSQRWQVZO5CYVHAA5WTVWFH6SY/story/)). La Procuraduría avaló el acuerdo. La Contraloría se opuso porque veía riesgo de impunidad ([CRHoy](https://crhoy.com/nacionales/contraloria-se-niega-a-conciliar-y-pide-castigar-a-h-solis/)).
+
+Uno de los cinco acusados era Carlos Solís Murillo, gerente financiero del Conavi, que diez años después figura como acusado en Cochinilla ([La Nación](https://www.nacion.com/sucesos/judiciales/fiscalia-y-contraloria-se-oponen-a-conciliar-en/JNOVTJDRXVBG5JZIDFSBRHDJFU/story/)).
+
+#### Cementazo: los créditos
+
+El Banco de Costa Rica dio al empresario Juan Carlos Bolaños líneas de crédito para importar cemento chino; las notas de prensa las cifran entre más de US$30 millones y más de US$40 millones ([CRHoy](https://crhoy.com/nacionales/piden-ampliar-prision-preventiva-contra-jcb-y-barrenechea/)). En noviembre de 2017 fueron detenidos Bolaños, el gerente del banco, Mario Barrenechea, y cinco funcionarios más ([Semanario Universidad](https://semanariouniversidad.com/pais/rescate-casos-del-cementazo-llevo-prision-bolanos-barrenechea/)).
+
+Bolaños cumplió tres años de prisión preventiva sin haber sido juzgado ([Semanario Universidad](https://semanariouniversidad.com/pais/juan-carlos-bolanos-queda-libre-tres-anos-despues-aunque-sigue-sospechoso-por-el-cementazo/)). Barrenechea murió en 2020 sin que la Fiscalía hubiera presentado acusación en su contra ([Semanario Universidad](https://semanariouniversidad.com/?p=206523)).
+
+La audiencia para decidir si la causa del BCR va a juicio empezó en setiembre de 2024, con Bolaños, la expresidenta del banco Paola Mora y otros seis imputados ([La Nación](https://www.nacion.com/sucesos/judiciales/caso-del-cemento-chino-entra-en-prolongada/D3PBHIQCOJFSJN53DVLA2XR4R4/story/)). No se encontró su resultado. La causa paralela, por créditos de US$13,5 millones del Banco Popular, tenía juicio para noviembre de 2026 y se reprogramó para 2029: doce años después de abierto el expediente ([Teletica](https://www.teletica.com/nacional/caso-cemento-chino-banco-popular-llegara-a-juicio-12-anos-despues_420231)).
+
+#### Cementazo: las influencias
+
+La comisión legislativa dio por acreditado que el diputado Otto Guevara usó su cargo para incidir en los negocios de Bolaños, señaló también al diputado Víctor Morales Zapata y recomendó destituir al magistrado Celso Gamboa ([Semanario Universidad](https://semanariouniversidad.com/?p=122791)). En sede penal, la causa contra los dos diputados fue desestimada ([Semanario Universidad](https://semanariouniversidad.com/?p=127986)).
+
+La Asamblea destituyó a Gamboa en 2018 con 39 votos ([CRHoy](https://www.crhoy.com/39-diputados-destituyen-a-celso-gamboa-por-el-cementazo/)). En agosto de 2025 un tribunal lo absolvió de tráfico de influencias, junto con el exalcalde Johnny Araya y la exfiscala Berenice Smith, en una causa de 2016; la propia Fiscalía pidió la absolutoria ([La Nación](https://www.nacion.com/sucesos/celso-gamboa-absuelto-todavia-queda-el-caso-del/FTZTS5CKXFFS7DMP2DNTUQM5C4/story/), [Teletica](https://www.teletica.com/amp/nacional/fiscalia-pide-absolutoria-para-celso-gamboa-johnny-araya-y-berenice-smith_389958)). Una comisión política y un tribunal penal exigen pruebas distintas, y aquí llegaron a resultados distintos.
+
+#### Soresco: la refinería que no se construyó
+
+Recope y la petrolera china CNPCI crearon Soresco en 2009 para modernizar la refinería de Moín. Cada una aportó US$50 millones. El proyecto nunca pasó del papel y el dinero se fue consumiendo en gastos de operación ([CRHoy](https://crhoy.com/nacionales/recope-pago-%E2%82%A1602-millones-en-abogados-extranjeros-para-defenderse-por-fiasco-de-refineria/)). Tras un arbitraje en Londres, quedaban cerca de US$36 millones para repartir entre los dos socios ([CRHoy](https://crhoy.com/nacionales/que-pasara-con-los-17-millones-que-recuperaria-el-estado-tras-la-fallida-refineria-china/)).
+
+La Fiscalía investigaba el contrato desde 2012. En julio de 2022 un juez sobreseyó a los imputados: aun con toda la prueba deseada, razonó, las conductas no serían delito ([CRHoy](https://crhoy.com/nacionales/imputados-de-caso-soresco-se-libran-de-juicio-juez-dicto-sobreseimiento/)). Hubo pérdida y no hubo delito. Es la distinción que el ensayo plantea entre fracaso económico y crimen.
+
+#### ICE-Alcatel: el testigo que anuló el caso
+
+En abril de 2011 el expresidente Miguel Ángel Rodríguez fue condenado a cinco años de prisión por un contrato de telefonía celular entre el ICE y la francesa Alcatel ([La Nación](https://www.nacion.com/sucesos/poder-judicial/Fiscal-absuelve-Miguel-Angel-Rodriguez_0_1580042059.html)). Fue absuelto en apelación, la Sala Tercera anuló esa absolutoria en 2014, y en diciembre de 2015 fue absuelto de nuevo.
+
+La razón fue procesal. Los jueces declararon ilícito el criterio de oportunidad que la Fiscalía dio al exdirectivo del ICE José Antonio Lobo a cambio de declarar, y con él cayó la prueba derivada ([La Nación](https://www.nacion.com/sucesos/judiciales/tribunal-de-apelacion-absuelve-por-segunda-ocasion-a-expresidente-miguel-angel-rodriguez/36QJ6MROOBBFJGDOX3WPVWH26M/story/)). La Sala Tercera cerró el caso en 2016 ([La Nación](https://www.nacion.com/sucesos/judiciales/sala-tercera-confirma-absolutoria-de-miguel-angel-rodriguez-en-caso-ice-alcatel/I5VBDSXU3BALHNSM4EDFPDXLEY/story/)).
+
+#### Los US$906.000 de una consultoría
+
+El expresidente José María Figueres recibió US$906.000, en varios pagos, de la empresa de un exasesor suyo contratada por Alcatel. Sostiene que fue una consultoría y admite que no hay documento que la respalde, porque se basó en la confianza ([CRHoy](https://crhoy.com/nacionales/lasombradefigueres-que-es-el-caso-alcatel-y-por-que-todavia-persigue-al-candidato-liberacionista/)). El 19 de setiembre de 2007 la Fiscalía desestimó la investigación por falta de pruebas que lo ligaran a un delito ([La República](https://www.larepublica.net/noticia/figueres_libre_de_causas_para_volver)). Nunca fue acusado.
+
+#### Reaseguros: veinticinco años para una absolutoria
+
+El caso nació de hechos denunciados en 2001 sobre los reaseguros del INS y del ICE. El 29 de mayo de 2026 el Tribunal Penal de Hacienda absolvió a Miguel Ángel Rodríguez y a los demás acusados, entre ellos los exjefes de reaseguros de ambas instituciones. Para los jueces, el dinero salía de las aseguradoras y los corredores: era privado, y sin caudal público no hay peculado ([La Nación](https://www.nacion.com/sucesos/miguel-angel-rodriguez-absuelto-por-peculado-25/KETLII5FZZD2XDAXIMUJU3JXSU/story/)).
+
+La Fiscalía había pedido 132 años de prisión por once delitos ([CRHoy](https://crhoy.com/nacionales/fiscalia-pidio-132-anos-de-carcel-contra-expresidente-rodriguez-en-caso-reaseguros/)). El tribunal condenó al Estado, al INS y al ICE a pagar más de US$7,1 millones ([CRHoy](https://crhoy.com/nacionales/estado-tendra-que-pagar-mas-de-7-millones-en-indemnizaciones-tras-absolutorias-en-caso-reaseguros/)). La sentencia fue apelada, y en setiembre de 2026 Rodríguez ofreció renunciar al cobro si las instituciones retiraban sus recursos ([CRHoy](https://crhoy.com/nacionales/miguel-angel-rodriguez-ofrece-renunciar-a-indemnizacion-si-el-estado-retira-apelaciones/)).
+
+### 21. Lo que falló en cada uno
+
+![Nueve columnas con los años de proceso de cada caso: Reaseguros 25, Crucitas 15, La Trocha 14, ICE-Alcatel 12, Soresco 10, cemento chino 9, Caja-Fischel 7, Banco Anglo 7 y Cochinilla 5. Las rojas siguen sin sentencia.](img/fig-09-duracion.svg)
+
+El ensayo enumera fallas recurrentes. Los diez expedientes las muestran con nombre.
+
+| Falla | Dónde se ve | Qué pasó |
+| --- | --- | --- |
+| Prescripción | Crucitas | El expresidente fue sobreseído en 2019 por hechos de 2008 |
+| Responsabilidad que no sube | La Trocha | 48 sobreseídos; el juicio quedó contra 13 personas, trece años después |
+| Tipo penal que no calza | Reaseguros | Se acusó de peculado y el dinero resultó privado |
+| Prueba contaminada | ICE-Alcatel; Diamante | Criterio de oportunidad ilícito; escuchas anuladas en 2025 |
+| Conciliación discutida | Adelanto a H Solís | ₡163 millones cerraron el caso, con la Contraloría en contra |
+| Planos confundidos | Cementazo | La comisión legislativa señaló a diputados; la vía penal desestimó |
+| Fracaso sin delito | Soresco | Se perdió dinero público y el juez no halló conducta típica |
+
+El tiempo es el factor común. De los nueve casos de la lámina, los dos que terminaron en condena firme tardaron siete años. Los que llegaron a doce o más acabaron en absolutoria, en prescripción, o siguen abiertos.
+
+El costo también corre contra el Estado. En Reaseguros, después de veinticinco años, el condenado a pagar fue el Estado.
+
+Los datos admiten la lectura contraria. Una absolutoria puede significar que la acusación era infundada: varios acusados pasaron diez o veinte años bajo proceso para ser declarados inocentes, y uno murió sin haber sido acusado. Las dos lecturas llevan a la misma falla. El sistema tarda demasiado tanto para condenar como para absolver.
+
+## Séptima parte: chorizos
+
+### 22. Tres décadas de casos
+
+En Costa Rica se llama chorizo al negocio hecho con dinero o poder público en beneficio propio. La palabra es de la calle; la calificación de delito solo la da un tribunal. Este capítulo ordena por fecha los casos que llegaron a investigación penal, con su monto y su estado. No es una lista completa: son los que se pudieron documentar con fuente.
+
+| Año | Caso | Institución | Monto documentado | Estado |
+| --- | --- | --- | --- | --- |
+| 1994 | Cierre del Banco Anglo | Banco Anglo Costarricense | Pérdidas de 1,3 % del PIB | Condena: gerente y exdirectivos |
+| 2001 | Reaseguros | INS e ICE | El Estado fue condenado a pagar US$7,1 millones | Absolutoria en 2026, apelada |
+| 2004 | Caja-Fischel | CCSS | Préstamo finlandés de US$39,5 millones | Condena: tres años, sin prisión efectiva |
+| 2004 | ICE-Alcatel | ICE | Contrato de telefonía celular | Absolutoria, firme en 2016 |
+| 2008 | Crucitas | Presidencia y Ministerio de Ambiente | Proyecto minero anulado | Prescripción y absolutoria |
+| 2010 | Deuda política del PAC | Partido y TSE | ₡353 millones | Condena: extesorero, seis años |
+| 2010 | Deuda política del Movimiento Libertario | Partido y TSE | ₡209 millones | Condena: exdiputado, ocho años |
+| 2011 | Adelanto a H Solís | Conavi | ₡1.000 millones adelantados | Conciliación por ₡163 millones |
+| 2012 | La Trocha | Conavi y MOPT | Facturas por ₡1.234 millones | Juicio sin sentencia |
+| 2012 | Soresco | Recope | US$50 millones aportados | Sobreseimiento |
+| 2017 | Cementazo | BCR y Banco Popular | Créditos de más de US$30 millones y de US$13,5 millones | Sin sentencia; un juicio fijado para 2029 |
+| 2020 | UPAD | Casa Presidencial | Datos personales de ciudadanos | Decreto inconstitucional; sin juicio |
+| 2021 | Cochinilla | Conavi | Contratos por ₡237.000 millones a dos empresas | Dos acusaciones; sin juicio |
+| 2021 | Diamante | Seis municipalidades | 15 proyectos de obra vial cantonal | Escuchas anuladas; en reexamen |
+| 2024 | Barrenador | CCSS | Presunto sobreprecio de ₡12.400 millones al año | En investigación |
+| 2025 | BCIE-Cariñitos | Casa Presidencial | Contrato de US$405.800 | Fuero no levantado; causa suspendida |
+
+#### Los casos con condena
+
+**Banco Anglo.** El banco estatal, fundado en 1863, cerró el 14 de setiembre de 1994 técnicamente quebrado. Entre las causas estuvo la compra de bonos de deuda venezolana ([La Nación](https://www.nacion.com/economia/politica-economica/77-anos-de-la-nacion-el-cierre-del-banco-anglo/DFKPWP7R6JG2VKPSDCLICH4BEM/story/)). Las pérdidas equivalieron a 1,3 % del PIB ([Estrategia y Negocios](https://www.revistaeyn.com/finanzas/conozca-las-quiebras-bancarias-mas-grandes-que-sacudieron-a-latinoamerica-EM32581027)). El gerente Carlos Hernán Robles fue condenado por 17 delitos de peculado ([La Nación](https://www.nacion.com/el-pais/siete-culpables-en-caso-del-banco-anglo/OEKFVSCH3JCHRL2ZBDXWY353VE/story/)). Los exdirectivos recibieron 15 años de prisión en 2001 ([La Nación](https://www.nacion.com/el-pais/politica/costa-rica-gana-juicio-a-exdirectivos-del-banco/GS2UBOSKBREKJF5BXNVJOUL2FE/story/)).
+
+**Caja-Fischel.** La CCSS compró equipo médico con un préstamo finlandés, tramitado con pago de comisiones; las fuentes lo cifran en US$32 millones o US$39,5 millones ([Semanario Universidad](https://semanariouniversidad.com/?p=144711)). En 2009 el expresidente Rafael Ángel Calderón Fournier fue condenado a cinco años por dos delitos de peculado, y el tribunal ordenó que los US$520.000 que recibió pasaran al Estado ([La Nación](https://www.nacion.com/sucesos/judiciales/tribunal-condena-a-calderon-a-cinco-anos-de-prision/GXL35MEEJBEGHJWKXVRJ2V3ALY/story/)). En 2011 la Sala Tercera recalificó a un solo delito y bajó la pena a tres años, lo que lo eximió de prisión, igual que a otros cinco condenados ([La Nación](https://www.nacion.com/sucesos/sala-iii-condena-a-calderon-pero-lo-exime-de-ir-a-prision/NNEGVTFGAJDYNONTAZT67Y4OMM/story/)). Un tribunal resolvió después que no debía pagar daños a la Caja, porque no se probó sobreprecio ([La Nación](https://www.nacion.com/sucesos/judiciales/tribunal-exonera-a-expresidente-calderon-de-danos-a-la-caja-por-compra-de-equipo-medico/MFCFLRFEKRCAPMREIAWNCEO3KA/story/)).
+
+**Deuda política de 2010.** El extesorero del PAC Maynor Sterling fue condenado a seis años, y un colaborador a tres, por cobrar al TSE casi ₡353 millones con contratos falsos ([La Nación](https://www.nacion.com/el-pais/politica/pac-condenado-por-estafa-al-tse/EAKA24PGPVDUVOBT3QJPEOZXYQ/story/)). El exdiputado y extesorero del Movimiento Libertario Ronaldo Alfaro recibió ocho años por cobrar ₡209 millones por capacitaciones falsas ([La Nación](https://www.nacion.com/el-pais/politica/tribunal-confirma-prision-para-extesorero-del/47PBEO6CWJBHNDDCYPE47Y6ZKE/story/)). Los dos partidos fueron condenados a devolver el dinero; el Libertario se declaró sin recursos para pagar ([La Nación](https://www.nacion.com/el-pais/politica/movimiento-libertario-se-declara-sin-recursos-para/QQRPLVBFVBGTLCARBGMLNIOQOQ/story/)).
+
+#### Los casos abiertos
+
+**Diamante.** En noviembre de 2021 fueron detenidos seis alcaldes en ejercicio: Johnny Araya (San José), Mario Redondo (Cartago), Humberto Soto (Alajuela), Arnoldo Barahona (Escazú), Alfredo Córdoba (San Carlos) y Alberto Cole (Osa). Se investigan presuntas dádivas de la constructora MECO en 15 proyectos de obra vial ([La Nación](https://www.nacion.com/sucesos/error-de-jueza-penal-pondria-en-riesgo-prueba/DYARTM55HJB67FDS2CDBTH6BTI/story/)). El 10 de diciembre de 2025 un juez anuló las escuchas telefónicas y todo lo actuado a partir de ellas, por un error formal en la resolución que las autorizó ([CRHoy](https://crhoy.com/nacionales/juez-ordena-anular-escuchas-telefonicas-en-caso-diamante-que-implica-esto/)). En abril de 2026 un tribunal acogió en parte la apelación de la Fiscalía y ordenó reexaminar las pruebas ([Delfino](https://www.delfino.cr/2026/04/tribunal-da-respiro-al-caso-diamante-y-ordena-reexaminar-pruebas-claves)). Ninguno ha sido juzgado.
+
+**Barrenador.** En setiembre de 2024 la Fiscalía allanó la casa de la presidenta ejecutiva de la CCSS, Marta Esquivel, y confirmó ocho detenciones ([La Nación](https://www.nacion.com/politica/fiscalia-allana-casa-de-marta-esquivel-presidenta/BFDRWWOOBVDDFEOLHFU3OKUHDE/story/)). Investiga un presunto sobreprecio de ₡12.400 millones al año en la adjudicación de 138 Ebáis a cooperativas y una asociación ([La Nación](https://www.nacion.com/sucesos/dos-tribunales-se-declararon-incompetentes-para/2EHZNTW7DVBZTDMMCNNXA2VTFM/story/)). En enero de 2025 el presidente la nombró ministra de Planificación, cargo con inmunidad ([CRHoy](https://crhoy.com/nacionales/marta-esquivel-tendra-inmunidad-como-ministra-de-mideplan/)). El director del OIJ dijo que el caso quedó en punto muerto ([La Nación](https://www.nacion.com/sucesos/caso-barrenador-paralizado-tras-nombramiento-de/RPQUL6BJQZH43C63HH5PO3MC4Q/story/)). Esquivel fue electa después diputada; ha pedido respetar el proceso judicial ([La Nación](https://www.nacion.com/politica/marta-esquivel-hay-que-respetar-el-proceso/RMTU6TUQNZBM7F3VIRLDTGULAI/story/)).
+
+**BCIE-Cariñitos.** En abril de 2025 la Fiscalía acusó al presidente Rodrigo Chaves y a su ministro de Cultura de concusión, por un contrato de US$405.800 financiado por el BCIE. El 1 de julio la Corte Plena pidió, por 15 votos contra 7, levantarle la inmunidad; nunca lo había pedido para un presidente en ejercicio ([La Nación](https://www.nacion.com/politica/corte-solicita-levantar-inmunidad-a-rodrigo-chaves/ES2OOMOZCNAHXKRN5MHXM3PY6M/story/)). El 22 de setiembre la Asamblea votó 34 a 21 y no alcanzó los 38 votos necesarios. El expediente quedó congelado hasta que dejara el cargo ([CRHoy](https://crhoy.com/nacionales/diputados-no-alcanzaron-votos-para-levantar-inmunidad-a-chaves-por-caso-bcie-carinitos/)). No se verificó su estado posterior.
+
+**UPAD.** En febrero de 2020 un decreto creó la Unidad Presidencial de Análisis de Datos, con acceso a datos personales; se derogó cuatro días después ([La Nación](https://www.nacion.com/politica/finaliza-revision-de-celulares-y-tabletas-del/JESP2OUMPBAJRCED4PA55CTEVU/story/)). La Sala Constitucional lo declaró inconstitucional ([Teletica](https://www.teletica.com/politica/sala-constitucional-declara-inconstitucional-creacion-de-la-upad_317886)). La Fiscalía pidió juicio contra el entonces presidente Carlos Alvarado ([Teletica](https://www.teletica.com/politica/fiscalia-pide-apertura-de-juicio-contra-presidente-alvarado-por-caso-upad_304463)). Alvarado declaró que nunca se ordenó espiar a nadie ([La Nación](https://www.nacion.com/el-pais/politica/carlos-alvarado-declara-ante-fiscalia-por-caso/T336UPWHJ5CQLKIIX62OE56SBA/story/)). No se ha celebrado juicio. Otra causa en su contra, por nombramientos, terminó en sobreseimiento ([El Observador](https://observador.cr/archivan-una-de-las-causas-penales-contra-expresidente-alvarado-y-exministro-mendez-mata-hechos-denunciados-no-configuraban-delito/)).
+
+### 23. Quiénes: por cargo
+
+Ordenados por el cargo que ocupaban, los mismos expedientes muestran hasta dónde llegó cada proceso.
+
+#### Presidentes
+
+De los nueve presidentes que gobernaron entre 1990 y 2026, siete fueron investigados o acusados penalmente. Uno fue condenado.
+
+| Presidente | Caso | Resultado |
+| --- | --- | --- |
+| Rafael Ángel Calderón (1990-1994) | Caja-Fischel | Condenado por peculado: tres años, sin prisión efectiva |
+| José María Figueres (1994-1998) | Consultoría ligada a Alcatel | Investigación desestimada en 2007; nunca acusado |
+| Miguel Ángel Rodríguez (1998-2002) | ICE-Alcatel y Reaseguros | Absuelto en ambos |
+| Óscar Arias (2006-2010) | Crucitas | Sobreseído por prescripción en 2019 |
+| Laura Chinchilla (2010-2014) | La Trocha | Sobreseída |
+| Carlos Alvarado (2018-2022) | UPAD | Acusado; sin juicio |
+| Rodrigo Chaves (2022-2026) | BCIE-Cariñitos | Acusado; la Asamblea no levantó el fuero |
+
+Los otros dos son Abel Pacheco y Luis Guillermo Solís. El informe legislativo del cementazo incluyó recomendaciones que alcanzaron a Solís ([Semanario Universidad](https://semanariouniversidad.com/?p=123637)); eso es una conclusión política, no una causa penal.
+
+#### Ministros y jerarcas
+
+- **Roberto Dobles**, ministro de Ambiente: condenado en 2015 y absuelto en 2023 por Crucitas.
+- **Francisco Jiménez**, ministro del MOPT: sobreseído en La Trocha.
+- **Eliseo Vargas**, presidente ejecutivo de la CCSS y exdiputado: condenado en Caja-Fischel; en ICE-Alcatel recibió además dos años por enriquecimiento ilícito ([La República](https://www.larepublica.net/noticia/de_nueve_acusados_solo_uno_fue_absuelto_en_caso_icealcatel)).
+- **Marta Esquivel**, presidenta ejecutiva de la CCSS y luego ministra: investigada en Barrenador.
+- **Mario Barrenechea**, gerente del BCR: detenido en 2017; murió en 2020 sin haber sido acusado.
+- **Carlos Hernán Robles**, gerente del Banco Anglo: condenado por 17 delitos de peculado.
+- **Carlos Solís Murillo**, gerente financiero del Conavi: acusado en el caso que se concilió en 2021 y acusado de nuevo en Cochinilla.
+
+#### Magistrados, jueces y fiscales
+
+Solo dos magistrados han sido destituidos en la historia del país: Óscar González, de la Sala Primera, en 2014, y Celso Gamboa, de la Sala Tercera, en 2018 ([La Nación](https://www.nacion.com/el-pais/primer-extraditado-en-la-historia-de-costa-rica-es/S3A4KBL2HREJ7H5KZLDL4LR5DQ/story/)). Por el cementazo, la Corte Plena amonestó además a cuatro magistrados por falta grave ([La Nación](https://www.nacion.com/sucesos/judiciales/corte-cambio-de-opinion-suspende-dos-meses-sin/XXVXKBQ6YZAIDAUBYIIKFRJQ2A/story/)).
+
+Gamboa, que antes fue ministro de Seguridad, fue extraditado a Estados Unidos el 20 de marzo de 2026, acusado de narcotráfico en una corte federal de Texas. Fue la primera extradición de costarricenses ([Delfino](https://www.delfino.cr/2026/03/celso-gamboa-y-edwin-lopez-se-convierten-en-los-primeros-costarricenses-extraditados-a-los-estados-unidos)). Ese proceso no ha concluido.
+
+En la judicatura ordinaria, un juez de Jacó que dictó un sobreseimiento a favor de sospechosos de narcotráfico internacional mantenía frenado su despido desde 2023 con acciones legales ([CRHoy](https://crhoy.com/nacionales/juez-detenido-en-garabito-mantiene-frenado-su-despido-con-acciones-legales-desde-2023/)).
+
+#### Diputados y partidos
+
+- **Ronaldo Alfaro**, exdiputado del Movimiento Libertario: ocho años por estafa al TSE.
+- **Otto Guevara y Víctor Morales Zapata**, diputados: señalados por la comisión del cementazo; causa penal desestimada.
+- **El PAC y el Movimiento Libertario**, como partidos: condenados a devolver lo cobrado de más en 2010.
+
+#### Alcaldes
+
+Los seis alcaldes de Diamante siguen sin juicio. Una condena reciente es la del exalcalde de Paraíso Marvin Solano: tres años en octubre de 2026 por tráfico de influencias agravado y fraude de ley en el permiso de un motel, con ejecución condicional de la pena ([Infobae](https://www.infobae.com/costa-rica/2026/10/30/exalcalde-de-paraiso-en-costa-rica-es-condenado-a-tres-anos-de-prision-por-irregularidades-en-la-construccion-de-un-motel/)).
+
+#### Empresas contratistas
+
+- **MECO y H Solís**, constructoras: sus dueños están acusados en Cochinilla; MECO figura también en Diamante.
+- **Corporación Fischel**: su expresidente fue condenado en Caja-Fischel.
+- **Las cooperativas de salud** del caso Barrenador: adjudicatarias de los Ebáis; el caso sigue en investigación.
+
+No se encontró, con fuente verificable, una condena por corrupción contra un sindicato o su dirigencia, ni contra un regidor en los casos revisados. El papel documentado de los gremios es el del capítulo 12: defender en la calle y en los tribunales los regímenes que negociaron.
+
+### 24. Lo que nunca resultó
+
+Contados por su desenlace, los dieciséis casos de la tabla del capítulo 22 quedan así.
+
+| Desenlace | Casos | Cuáles |
+| --- | --- | --- |
+| Condena firme | 4 | Banco Anglo, Caja-Fischel, deuda política del PAC y del Movimiento Libertario |
+| Absolutoria | 2 | ICE-Alcatel, Reaseguros |
+| Prescripción o sobreseimiento | 2 | Crucitas, Soresco |
+| Conciliación | 1 | Adelanto a H Solís |
+| Sin sentencia a diciembre de 2026 | 7 | La Trocha, Cementazo, UPAD, Cochinilla, Diamante, Barrenador, BCIE |
+
+Cuatro de dieciséis terminaron en condena. En tres, los condenados fueron un gerente, unos directivos y tesoreros de partido. En la cuarta fue un expresidente, que no fue a prisión.
+
+El patrón general lo midió el Estado de la Justicia. Entre 2015 y 2018, el 68,9 % de las causas que la Fiscalía Anticorrupción terminó en la etapa preparatoria se cerró con desestimación o sobreseimiento ([Estado de la Justicia](https://repositorio.conare.ac.cr/server/api/core/bitstreams/4708c002-affc-490f-950d-46d5bdd0bc74/content)). En cambio, de los juicios contados por el Ministerio Público, el 64 % terminó en condena ([Semanario Universidad](https://semanariouniversidad.com/pais/denuncias-por-corrupcion-crecieron-500-en-cuatro-anos/)). El filtro está antes del juicio.
+
+Tres salvedades son necesarias.
+
+1. **Un caso sin condena no prueba un delito impune.** Puede ser una acusación sin sustento. Rodríguez fue absuelto en dos causas y Dobles en una.
+2. **Siete casos siguen abiertos.** Pueden terminar en condena. Lo que ya se sabe es cuánto han tardado.
+3. **La lista está sesgada hacia lo grande.** Los casos pequeños, que son la mayoría, rara vez llegan a la prensa.
+
+Para el contribuyente, el resultado práctico se parece en casi todos los desenlaces. Las pérdidas del Anglo y de Soresco se socializaron, y en Reaseguros el condenado a pagar fue el Estado.
+
+## Octava parte: los números
+
+### 25. El tamaño del Estado y de su deuda
+
+Esta parte no agrega argumentos. Pone en gráficos las series que el libro cita, para que cada lector mida. Solo se grafican los años con dato publicado.
+
+![Línea de la deuda del Gobierno Central como porcentaje del PIB: 32,5 en 1998, 41 en 2002, 33,2 en 2006, 24,1 en 2008, 51,6 en 2018, 68 en 2021, 63 en 2022, 61,1 en 2023, 59,9 en noviembre de 2024 y 61,1 en agosto de 2026. Una línea punteada marca el 60 por ciento.](img/fig-10-deuda.svg)
+
+La deuda del Gobierno Central tocó su mínimo en 2008: 24,1 % del PIB. Antes había sido de 32,5 % en 1998 y 41 % en 2002. Entre 2008 y 2021 aumentó más de 40 puntos, hasta 68 % ([Hacienda](https://www.hacienda.go.cr/docs/HACIENDA_EN_ACCION_TRAZANDO_LA_PROSPERIDAD_FISCAL_2022-2026.pdf)). Cruzó el 50 % en 2018 ([Asamblea Legislativa](https://asamblea.go.cr/glcp/Analisis_Presupuestario/Informes%20Impacto%20Presupuestario/A%C3%B1o%202024/AL-DAPR-INF-013-2024-%20Deuda%20Pu%CC%81blica%20Gobierno%20Central.pdf)).
+
+Después bajó: 63 % en 2022 y 61,1 % en 2023 ([Hacienda](https://www.hacienda.go.cr/docs/cp09-2024.pdf)), y 59,9 % en noviembre de 2024 ([Hacienda](https://www.hacienda.go.cr/docs/CP_04-Boletin_de_cifras_fiscales_noviembre_2024.pdf)). En 2025 volvió a superar el 60 % ([La Nación](https://www.nacion.com/economia/por-que-el-endeudamiento-de-costa-rica-cerro-en/ATA55HSM5RFONKQS26QAYQOUMU/story/)), y en agosto de 2026 era de 61,1 % ([El Financiero](https://www.elfinancierocr.com/finanzas/deuda-del-gobierno-no-baja-y-encadena-al-pais-a-la/ZZZRGYZH6FFDNHWGWROPAQKOO4/story/)). En dieciocho años se multiplicó por dos y medio.
+
+![Columnas del balance financiero del Gobierno Central como porcentaje del PIB: superávit de 0,2 en 2008; déficit de 5,9 en 2018, de 6,96 en 2019, de 5 en 2021 y de 2,5 en 2022.](img/fig-11-balance.svg)
+
+El origen fue una década de déficit. En 2008 el Gobierno tuvo un superávit de 0,2 % del PIB; en 2018 el déficit fue de 5,9 % ([La Nación](https://www.nacion.com/el-pais/politica/gobierno-sufrio-en-noviembre-del-2018-su-peor/AAYZKZYKGZGMJIYTKZ33HAUHKM/story/)). El de 2019, de 6,96 %, fue el mayor desde 1980, y cerró diez años seguidos con faltantes superiores al 4 % ([La Nación](https://www.nacion.com/economia/indicadores/deficit-fiscal-del-gobierno-cerro-en-696-en-el/F4MLGVSVY5B6RE75V4F2ODBFMQ/story/)). En 2022 había bajado a 2,5 %, y 2023 cerró con superávit primario, es decir, antes de intereses ([Hacienda](https://www.hacienda.go.cr/docs/cp09-2024.pdf)).
+
+![Tres pares de columnas. Deuda del Gobierno Central: 24,1 por ciento del PIB en 2008 y 61,1 en 2026. Deuda del Estado con la CCSS: 2 billones de colones en 2020 y 4,67 en 2026. Remuneraciones públicas: 18 por ciento del PIB en 2016 y 13,4 en 2024.](img/fig-12-pares.svg)
+
+No todo creció. Las remuneraciones públicas bajaron de 18 % a 13,4 % del PIB entre 2016 y 2024, como muestra el capítulo 8. Lo que crece son las obligaciones: la deuda, y lo que el Estado le debe a la CCSS, que pasó de cerca de ₡2 billones en 2020 a ₡4,67 billones ([Delfino](https://delfino.cr/2026/11/quien-le-cobra-al-estado)).
+
+La educación muestra la otra cara. La Constitución ordena 8 % del PIB y el presupuesto de 2026 asignó cerca del 5 % ([La Nación](https://www.nacion.com/el-pais/presupuesto-para-educacion-se-aleja-cada-vez-mas/HQBYFAFN7ZHODEG4WBA42XYKGQ/story/)). Cuando el servicio de la deuda toma 40 de cada 100 colones, lo que se ajusta es lo que no tiene acreedor.
+
+### 26. La corrupción en cifras
+
+La corrupción no se mide de forma directa. Hay tres aproximaciones: lo que perciben los expertos, lo que entra a la Fiscalía y lo que tardan los casos.
+
+![Línea del Índice de Percepción de la Corrupción de Costa Rica de 2012 a 2025: 54, 53, 54, 55, 58, 59, 56, 56, 57, 58, 54, 55, 58 y 56 puntos. El máximo fue 59 en 2017.](img/fig-13-ipc.svg)
+
+El Índice de Percepción de la Corrupción de Transparencia Internacional va de 0, muy corrupto, a 100, muy limpio. Costa Rica obtuvo 54 en 2012 y 53 en 2013, subió hasta 59 en 2017 y bajó a 56 en 2018 ([Knoema](https://guineab.opendataforafrica.org/atlas/Costa-Rica/Corruption-perceptions-index)). Marcó 58 en 2021 ([Delfino](https://www.delfino.cr/2022/01/costa-rica-se-mantiene-estancada-en-el-indice-de-percepcion-de-la-corrupcion-ipc-de-transparencia-internacional)), cayó a 54 en 2022 ([Delfino](https://delfino.cr/2023/01/costa-rica-registro-su-segundo-peor-puntaje-historico-en-el-indice-de-percepcion-de-la-corrupcion)), recuperó 58 en 2024 ([Delfino](https://delfino.cr/2025/02/costa-rica-mantiene-puntuacion-media-en-indice-de-percepcion-de-la-corrupcion)) y quedó en 56 en 2025, puesto 46 de 182 países ([La República](https://www.larepublica.net/noticia/costa-rica-baja-su-calificacion-en-el-indice-de-percepcion-de-la-corrupcion)).
+
+La lectura honrada es estancamiento, no desplome: en catorce años el país se movió entre 53 y 59 sin llegar a 60. Sigue siendo el mejor calificado de Centroamérica, muy por encima del promedio mundial de 43. La lámina amplía la escala para que el movimiento se vea; en la escala completa de 0 a 100 la línea es casi plana.
+
+![Cuatro columnas con las causas que ingresaron a la Fiscalía Anticorrupción: 1.537 en 2023, 1.504 en 2024, 1.589 en 2025 y 2.010 entre enero y noviembre de 2026.](img/fig-14-fapta.svg)
+
+Lo que sí crece es la entrada de causas. El Ministerio Público recibió 146 expedientes por presunta corrupción en 2015 y 740 en 2019 ([Semanario Universidad](https://semanariouniversidad.com/pais/denuncias-por-corrupcion-crecieron-500-en-cuatro-anos/)). La Fiscalía Anticorrupción recibió 1.537 causas en 2023, 1.504 en 2024, 1.589 en 2025 y 2.010 entre enero y noviembre de 2026 ([La Nación](https://www.nacion.com/politica/la-corrupcion-nos-afecta-a-todos-y-los-recortes/VCUSW2QY7BDGNCRBLYSVQE5V6E/story/)). Las dos series pueden no ser comparables entre sí.
+
+Más causas no equivale a más corrupción. Puede haber más denuncia o más vigilancia. Lo que el dato sí muestra es carga: en 2023 entraron 1.537 causas y salieron 778.
+
+La tercera medida es el tiempo, y está en la lámina del capítulo 21: veinticinco años para Reaseguros, quince para Crucitas, catorce y contando para La Trocha.
+
+#### Lo que los números permiten decir
+
+1. La deuda del Gobierno Central pasó de 24 % a más de 60 % del PIB entre 2008 y 2026.
+2. El servicio de esa deuda toma 40 de cada 100 colones del presupuesto de 2027.
+3. La percepción de corrupción está estancada desde 2012: no mejora ni se desploma.
+4. Los grandes casos tardan más de una década, y la mayoría de las causas se cierra antes del juicio.
+
+Lo que los datos no permiten decir es cuánta corrupción hay, ni si hoy es mayor que hace treinta años. No existe una serie que lo mida.
+
 ## Nota sobre los hechos
 
 Cada cifra lleva su enlace en el párrafo donde aparece. Las consultas se hicieron entre el 11 y el 12 de diciembre de 2026.
 
 - **Prensa como intermediaria.** La mayoría de los datos de Hacienda, la Contraloría, la CCSS, la OCDE y el FMI se tomaron de notas de prensa. Se leyeron directamente el clasificador del gasto de Hacienda, la lista de pluses de la UCR, los boletines y el presupuesto de pensiones del MTSS y el capítulo agrícola de la OCDE.
+- **Personas nombradas.** Los capítulos 19 a 24 nombran a personas por el cargo público que ocupaban y por expedientes judiciales públicos. Se indica el estado de cada proceso según la última nota encontrada. Quien no tiene condena firme conserva la presunción de inocencia, y varios de los nombrados fueron absueltos o sobreseídos.
+- **Correspondencia con el ensayo.** La relación entre los diez escenarios de «Anatomía jurídica de la corrupción» y diez expedientes reales es una lectura de este libro. El ensayo no nombra casos.
+- **Casos sin desenlace verificado.** No se encontró el resultado de la audiencia preliminar del cementazo en el BCR, el estado de la causa de la UPAD, el de la acusación contra Rodrigo Chaves después de mayo de 2026 ni el de las apelaciones de Reaseguros. La Trocha no tenía sentencia a finales de 2026.
+- **Lista incompleta.** El capítulo 22 reúne dieciséis casos documentados, no todos los que existen. Faltan, por no haberse verificado, Bancrédito, Aviación Civil, el Fondo de Emergencias, Yanber y Aldesa, entre otros. No se encontró ninguna condena por corrupción contra un sindicato o su dirigencia.
+- **Montos en disputa.** El préstamo finlandés aparece como US$32 millones o US$39,5 millones; el crédito del BCR, como más de US$30 millones o más de US$40 millones.
+- **Gráficos.** Usan solo los años con dato publicado; no se interpolaron valores. La deuda de 2018 varía de 51,6 % a 53,6 % del PIB según la fuente. Los años del gráfico de duración se cuentan desde que el caso se hizo público hasta su cierre, o hasta diciembre de 2026 si sigue abierto. Las cifras de la Fiscalía de 2026 cubren de enero a noviembre.
 - **Los 260 incentivos.** El informe de la Contraloría que los enumera no pudo abrirse. El libro nombra más de cien conceptos por otras vías y no afirma que sean los mismos 260. Las fuentes cuentan distinto: 21 o 52 en la CCSS, 5 u 88 en el MEP, 24 o 27 en el INS, según se cuenten tipos o variantes.
 - **Inventarios antiguos.** El conteo de 260 y el de 153 destinos son de 2018; los pluses del Poder Judicial, de 2018; los recargos del MEP, de 2017; las terceras pensiones, de 2022. Varios porcentajes se convirtieron en montos fijos con la Ley 9635, y varias cláusulas de convenciones ya fueron anuladas; se listan para mostrar qué se otorgó y dónde.
 - **Sin confirmar a diciembre de 2026.** El estado de los expedientes 25.797 (exoneraciones), 21.824 (terceras pensiones) y 24.786 (tope a pensiones), y la sentencia de fondo sobre el arroz.
 - **Sin dato localizado.** El costo fiscal atribuible a la migración, el total de aportes patronales públicos a solidaristas, el costo de las licencias sindicales, la composición exacta de los tenedores de deuda interna y las listas de incentivos del INS, Japdeva, la UNA y Hacienda.
 - **Sin fuente enlazada.** La inflación de 1982 y la descripción de las sanciones tributarias.
-- **Lecturas contrarias.** La Defensoría vincula la caída en PISA con el recorte de la inversión educativa. Los defensores de la Caja señalan la deuda del Estado, no el seguro obligatorio, como causa de su deterioro. Procomer atribuye a las zonas francas 198.619 empleos directos. Y las remuneraciones públicas bajaron de 18 % a 13,4 % del PIB entre 2016 y 2024.
+- **Lecturas contrarias.** La Defensoría vincula la caída en PISA con el recorte de la inversión educativa. Los defensores de la Caja señalan la deuda del Estado, no el seguro obligatorio, como causa de su deterioro. Procomer atribuye a las zonas francas 198.619 empleos directos. Las remuneraciones públicas bajaron de 18 % a 13,4 % del PIB entre 2016 y 2024. Y Costa Rica sigue siendo el país mejor calificado de Centroamérica en percepción de corrupción.
 

@@ -316,7 +316,7 @@ def construir():
     fuentes = len(set(re.findall(r'<a href="(https?://[^"]+)" rel="noopener">', "".join(cuerpo))))
     variables = f":root{{{TOKENS_CLARO}{figuras.variables(figuras.CLARO)}}}.dark{{{TOKENS_OSCURO}{figuras.variables(figuras.OSCURO)}}}"
     css = variables + CSS_PAGINA + figuras.CSS + "".join(estilos_figuras)
-    descripcion = "Un libro con cifras fechadas y fuentes enlazadas sobre cómo se financia el Estado costarricense, por qué crece su gasto y quién recibe qué: los 260 incentivos salariales, las partidas, los regímenes y quienes los defienden."
+    descripcion = "Un libro con cifras fechadas y fuentes enlazadas sobre cómo se financia el Estado costarricense, por qué crece su gasto y quién recibe qué: los 260 incentivos salariales, las partidas, los regímenes, quienes los defienden, los grandes casos de corrupción con su desenlace judicial y las series de deuda y percepción."
     pagina = f"""<!doctype html>
 <html lang="es">
 <head>
@@ -358,7 +358,7 @@ def construir():
 <ul class="insignias"><li class="insignia viva">Hechos y cifras fechadas</li><li class="insignia">Costa Rica · 2026</li></ul>
 <h1>Anatomía del Estado costarricense</h1>
 <p class="sub">Cómo se financia, por qué crece y quién recibe qué</p>
-<p class="entrada">En 2018 la Contraloría contó 260 incentivos salariales en 189 instituciones; solo 7 dependían de una evaluación. Este libro sigue el dinero: de dónde sale, en qué partida se registra, qué régimen lo reparte y quién lo defiende. Cada cifra lleva su año y su fuente.</p>
+<p class="entrada">En 2018 la Contraloría contó 260 incentivos salariales en 189 instituciones; solo 7 dependían de una evaluación. Este libro sigue el dinero: de dónde sale, en qué partida se registra, qué régimen lo reparte y quién lo defiende. Luego sigue los expedientes: dieciséis grandes casos de corrupción, con nombre, monto y desenlace judicial. Cada cifra lleva su año y su fuente.</p>
 <ul class="insignias"><li class="insignia">{capitulos} capítulos</li><li class="insignia">{laminas} láminas animadas</li><li class="insignia">{fuentes} fuentes enlazadas</li><li class="insignia">unos {minutos} minutos de lectura</li></ul>
 <div class="acciones"><a class="boton primario" href="#prologo">Empezar a leer</a><a class="boton contorno" href="{REPO}">Ver el repositorio</a></div>
 <div class="firma"><span class="mono">por</span>{josoroma_svg()}</div>

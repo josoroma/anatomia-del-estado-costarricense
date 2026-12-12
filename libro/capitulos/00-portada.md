@@ -39,4 +39,21 @@ Quinta parte: la mecánica
 
 18. Cómo se crean y por qué duran
 
+Sexta parte: corrupción jurídica
+
+19. Diez escenarios, diez expedientes
+20. Los expedientes, uno por uno
+21. Lo que falló en cada uno
+
+Séptima parte: chorizos
+
+22. Tres décadas de casos
+23. Quiénes: por cargo
+24. Lo que nunca resultó
+
+Octava parte: los números
+
+25. El tamaño del Estado y de su deuda
+26. La corrupción en cifras
+
 Nota sobre los hechos

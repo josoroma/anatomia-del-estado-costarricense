@@ -41,7 +41,7 @@ Este libro sigue el dinero del Estado costarricense: de dónde sale, por qué el
 
 Cada cifra lleva su año y su fuente enlazada. Donde un dato no pudo comprobarse, el texto lo dice.
 
-18 capítulos · unas 8.800 palabras · 8 láminas animadas · más de 100 fuentes enlazadas
+26 capítulos · unas 13.600 palabras · 14 láminas animadas · más de 200 fuentes enlazadas
 
 ## Contenido
 
@@ -80,6 +80,23 @@ Quinta parte: la mecánica
 
 18. Cómo se crean y por qué duran
 
+Sexta parte: corrupción jurídica
+
+19. Diez escenarios, diez expedientes
+20. Los expedientes, uno por uno
+21. Lo que falló en cada uno
+
+Séptima parte: chorizos
+
+22. Tres décadas de casos
+23. Quiénes: por cargo
+24. Lo que nunca resultó
+
+Octava parte: los números
+
+25. El tamaño del Estado y de su deuda
+26. La corrupción en cifras
+
 Al final, la nota sobre los hechos: qué se leyó directamente, qué viene de prensa y qué no se pudo confirmar.
 
 ## Láminas
@@ -98,6 +115,9 @@ Al final, la nota sobre los hechos: qué se leyó directamente, qué viene de pr
 - El informe de la Contraloría que enumera los 260 incentivos (DFOE-PG-SGP-00001-2018) no pudo abrirse. El libro nombra más de cien conceptos por otras vías: el clasificador del gasto de Hacienda y las listas que publican algunas instituciones.
 - La mayoría de las cifras oficiales se tomaron de prensa que cita a Hacienda, la Contraloría, la CCSS, la OCDE o el FMI.
 - Varios inventarios son de 2017 a 2022 y llevan su año.
+- Las partes sexta y séptima nombran a personas por expedientes judiciales públicos e indican el estado de cada proceso según la última nota encontrada. Quien no tiene condena firme conserva la presunción de inocencia.
+- La lista de casos no es completa: reúne los dieciséis que se pudieron documentar con fuente.
+- Los gráficos usan solo los años con dato publicado; no se interpolaron valores.
 
 ## Cómo se arma
 

@@ -61,6 +61,11 @@ Novena parte: los presupuestos con autonomía
 27. Quiénes son y cuánto reciben
 28. Qué publican sobre su gasto
 
+Décima parte: las barreras
+
+29. Aranceles: quién los paga
+30. Aperturas trabadas y quién está cerca del Estado
+
 Nota sobre los hechos
 
 ## Prólogo: lo que se ve y lo que no se ve
@@ -935,6 +940,99 @@ Desde marzo de 2023 la Ley Marco de Empleo Público sustituye el salario compues
 
 Si eso constituye un privilegio es un juicio del lector. Quienes defienden estos regímenes señalan que la autonomía protege a jueces, universidades y órganos de control de la presión del gobierno de turno, y que sus presupuestos llevan años de recortes. Quienes los critican señalan que más del 80 % del presupuesto judicial es planilla y que la autonomía se ha usado para fijar reglas salariales propias.
 
+## Décima parte: las barreras
+
+### 29. Aranceles: quién los paga
+
+El capítulo 16 mostró los mercados protegidos. Este detalla el instrumento más antiguo, el arancel, y explica por qué lo termina pagando quien compra.
+
+#### Cómo funciona
+
+Un arancel es un impuesto que se cobra en la aduana. Lo paga el importador y lo traslada al precio. Pero el efecto no se queda en el producto importado: el productor nacional puede vender hasta ese mismo precio sin perder clientes. El consumidor paga de más en todo lo que compra, importado o local. Una parte de ese sobreprecio va a Hacienda; la otra va al productor protegido, sin pasar por el presupuesto ni por la Asamblea.
+
+![Columnas con el arancel de importación de varios productos: lácteos 66 por ciento, papa y cebolla 46, azúcar 45, arroz 35 hasta 2022, promedio agropecuario 14,1 y promedio industrial 5,6.](img/fig-19-aranceles.svg)
+
+#### Cuánto y sobre qué
+
+El arancel promedio es bajo y los picos están en la comida. Según el examen de la Organización Mundial del Comercio, el promedio aplicado a productos agropecuarios es de 14,1 % y el de mercancías industriales, de 5,6 %. Los lácteos promedian 53,8 % ([CentralAmericaData](https://centralamericadata.com/es/article/home/Ms_proteccin_para_el_agro_menos_para_la_industria)).
+
+| Producto | Arancel | Fuente |
+| --- | --- | --- |
+| Lácteos (la mayoría) | 66 % | Banco Central |
+| Papa y cebolla | 46 % | Banco Central |
+| Azúcar | 45 % | Coprocom |
+| Arroz | 35 % hasta 2022 | Banco Central |
+| Promedio agropecuario | 14,1 % | OMC |
+| Promedio industrial | 5,6 % | OMC |
+
+Los datos del Banco Central vienen de una nota técnica sobre el costo de vida ([Banco Central](https://repositorioinvestigaciones.bccr.fi.cr/server/api/core/bitstreams/eb59ec20-3a93-4e04-ad13-6b097087ad7e/content)); el del azúcar, del estudio de Coprocom ([La Nación](https://www.nacion.com/economia/consumo/estudio-de-coprocom-revela-que-mercado-del-azucar/VKJFXJBHPJCAXPQAHRX575YLEY/story/)). En la OMC el país conserva techos aún más altos: hasta 233 % en productos animales y 95 % en lácteos ([Universidad Nacional](https://publica2.una.ac.cr/revistas/Relaciones%20Internacionales/Revista_90.1/analisis_arancelario.html)).
+
+No siempre fue así. El arancel promedio era de 100 % en 1980 y bajó a 4,5 % en 2004. Quedaron protegidos unos pocos productos: leche, arroz, frijol, pollo y azúcar ([INEC](https://inec.cr/wwwisis/documentos/ARCHIVO_VERTICAL/Agricultura/Agro_acepto_el_reto_para_transformarse_y_lo_logro.doc)).
+
+#### Cómo se ve en el precio
+
+La misma nota del Banco Central encontró que pan y cereales, lácteos, bebidas, pescado y vehículos cuestan más en Costa Rica que en países de ingreso alto, y cita los aranceles entre las causas. Leche, queso y huevos resultan hasta 26 % más caros que en la OCDE ([Semanario Universidad](https://semanariouniversidad.com/pais/leche-queso-y-huevos-en-costa-rica-son-hasta-26-mas-costosos-que-en-los-paises-de-ocde/)). La nota aclara que no toda la canasta es más cara: lo son esas categorías.
+
+El peso es desigual. Un hogar pobre gasta en comida una parte mayor de su ingreso, de modo que un arancel sobre alimentos funciona como un impuesto regresivo. El capítulo 16 da la medida para el arroz: cerca del 8 % del ingreso de los hogares más pobres, según la OCDE.
+
+#### Lo que responde el sector
+
+Los productores sostienen que la protección garantiza seguridad alimentaria y empleo rural, y que sus competidores reciben subsidios. El dato de la OCDE les da parte de razón en la magnitud: el apoyo al productor en Costa Rica es de 3,5 % de sus ingresos, frente a 13 % en el promedio de la organización. La diferencia está en la forma. Aquí el apoyo llega casi todo por precio, y lo paga el consumidor, no el presupuesto.
+
+### 30. Aperturas trabadas y quién está cerca del Estado
+
+Una barrera de entrada es una regla que impide a un competidor nuevo vender. Unas son monopolios por ley. Otras son cuotas, licencias, tarifas mínimas o excepciones a la ley de competencia.
+
+#### El diagnóstico externo
+
+La OCDE ubica a Costa Rica entre los países con regulación de mercados más estricta de la organización, por la complejidad de las normas, las barreras en servicios y redes y la elevada propiedad estatal. El uso de aranceles y controles de precios encarece insumos clave: electricidad, transporte, banca, seguros y combustibles ([OCDE](https://www.oecd.org/es/publications/estudios-economicos-de-la-ocde-costa-rica-2025_e6d0420b-es/full-report/maximising-trade-benefits_25f4db8b.html)).
+
+Cinco sectores conservan actos exceptuados de la ley de competencia: azúcar, arroz, café, transporte marítimo y colegios profesionales ([OCDE](https://www.comex.go.cr/media/8233/evaluaci%C3%B3n-del-derecho-y-la-pol%C3%ADtica-de-competencia-cr-esp-20-07-23.pdf)).
+
+#### Las aperturas, una por una
+
+| Sector | La barrera | El intento de apertura | Estado a diciembre de 2026 |
+| --- | --- | --- | --- |
+| Electricidad | El ICE es comprador único; tope a la generación privada | Expedientes 23.414 y 25.942 | Primer debate aprobado 27 a 25; faltan votos |
+| Combustibles | Monopolio de Recope | Recomendaciones de la OCDE | Sin proyecto verificado |
+| Azúcar | Ley 7818: cuotas y precios de LAICA; arancel de 45 % | Coprocom recomendó derogarla | Rechazado por el Gobierno en 2024 |
+| Arroz | Precio fijado y arancel de 35 % | Decretos de 2022 | Abierto; sentencia de fondo sin confirmar |
+| Transporte por plataforma | Sin ley desde 2015 | Expediente 23.736 | En plenario, con rentabilidad mínima por viaje |
+| Servicios profesionales | Tarifas mínimas de los colegios | Decreto del Ejecutivo | Anulado por la Sala Primera en 2025 |
+| Comercio exterior | Aranceles agrícolas | Adhesión al Acuerdo Transpacífico | Detenida en noviembre de 2026 |
+
+**Electricidad.** La generación privada tiene un tope de 15 % de la capacidad instalada, más otro 15 % bajo un segundo esquema, y solo el ICE puede comprarla ([Cámara de Industrias](https://cicr.com/wp-content/uploads/2024/07/Ley_armonizacion_V2.pdf)). El proyecto de armonización eléctrica pasó en primer debate en mayo de 2026 con 27 votos contra 25, pero no reunió los 38 que requería ([Infobae](https://www.infobae.com/costa-rica/2026/05/27/congreso-da-primer-aval-a-la-ampliacion-del-mercado-electrico-con-participacion-privada-en-costa-rica/)). En diciembre el Ejecutivo presentó un texto nuevo, el expediente 25.942, que elimina los límites de la Ley 7200 ([Delfino](https://delfino.cr/2026/12/gobierno-propone-abrir-mercado-electrico-y-eliminar-limites-a-la-generacion-privada-de-electricidad)). La oposición sostiene que la apertura podría subir tarifas y restar estabilidad al sistema ([Grupo de Diarios América](https://gda.com/detalle-de-la-noticia/?article=6081709)); un grupo de académicos de la UCR advierte que separar del ICE el centro de control sería desmantelarlo como rector ([UCR](https://www.ucr.ac.cr/noticias/2026/5/25/voz-experta-una-alerta-sobre-el-estado-del-proyecto-de-armonizacion-del-sistema-electrico-nacional.html)).
+
+**Azúcar.** Ningún productor de caña ni ingenio puede operar fuera de LAICA. Coprocom concluyó que un competidor no tendría acceso a la caña fuera de ese esquema ([El Observador](https://observador.cr/estudio-de-coprocom-senala-que-el-azucar-se-paga-mas-cara-en-costa-rica-por-ineficiencias-en-el-sector-productivo/)).
+
+**Plataformas de transporte.** Uber y DiDi operan desde 2015 sin que ningún gobierno haya fijado reglas ([Delfino](https://delfino.cr/2026/12/la-gobernanza-de-las-plataformas-retos-y-oportunidades)). El expediente 23.736 las regula, pero incluye una rentabilidad mínima por viaje y restricciones en terminales ([Forbes Centroamérica](https://forbescentroamerica.com/2026/12/03/costa-rica-impulsa-una-ley-para-equilibrar-la-competencia-entre-plataformas-de-transporte-y-taxis)). El Gobierno lo presenta como el fin de una competencia desleal contra los taxistas, que sí cargan con regulación. Un economista lo describe como un proyecto que declara el libre mercado y a la vez fija un precio mínimo ([La Nación](https://www.nacion.com/economia/competencia-perfecta-plataformas-y-taxisllego-la/MVM6I3CIRVGXHKIV3UM52AVWKE/story/)).
+
+**Servicios profesionales.** Coprocom recomendó eliminar la facultad de los colegios de fijar tarifas mínimas; su estudio concluyó que, entre los países comparados, solo Costa Rica las mantiene ([El Financiero](https://www.elfinancierocr.com/negocios/colegios-profesionales-alegan-que-estudio-de/QBASE4XGUNFD7CG2BLXW276224/story/)). Los colegios respondieron que el estudio desconoce su naturaleza legal.
+
+**Acuerdo Transpacífico.** Productores de leche, arroz, café, carne y hortalizas se opusieron a la adhesión ([La Nación](https://www.nacion.com/economia/acuerdo-transpacifico-por-que-preocupa-al-agro-de/ZK5YI64YEFG7JF7CYOGNJEON5E/story/)). La Cámara de Agricultura la llamó la mayor amenaza de los últimos tiempos para el sector ([Semanario Universidad](https://semanariouniversidad.com/pais/camara-de-agricultura-califica-a-acuerdo-transpacifico-como-la-mayor-amenaza-de-los-ultimos-tiempos-para-el-sector-agropecuario/)). En octubre de 2026 la fracción del PLN anunció su voto en contra ([Delfino](https://delfino.cr/2026/10/pln-anuncia-voto-en-contra-del-acuerdo-transpacifico)). Según un medio especializado, la presidenta detuvo el proceso a inicios de noviembre ([Agrolatam](https://www.agrolatam.com/actualidad-latam/costa-rica-frena-un-acuerdo-con-12-potencias-y-pone-en-debate-el-futuro-del-agro/)).
+
+#### Quién está cerca del Estado
+
+Reunidos en una sola tabla, estos son los grupos privados o gremiales que el libro documenta con una regla estatal a su favor.
+
+| Grupo | La regla que lo favorece | Dónde se detalla |
+| --- | --- | --- |
+| LAICA y los ingenios | Ley 7818: cuotas, precio y arancel de 45 % | Capítulos 16 y 29 |
+| Productores de lácteos, papa y cebolla | Aranceles de 46 % a 66 % | Capítulo 29 |
+| Arroceros e industriales del arroz | Precio fijado y arancel hasta 2022 | Capítulo 16 |
+| Colegios profesionales | Tarifas mínimas por ley | Capítulo 16 |
+| Taxistas con concesión | Licencias limitadas; proyecto con precio mínimo para su competencia | Este capítulo |
+| Empresas de zona franca | Exención de renta: ₡704.950 millones en 2024 | Capítulo 13 |
+| Constructoras de obra vial | Dos empresas con el 64 % del dinero del Conavi | Capítulo 20 |
+| Bancos estatales | Garantía del Estado sobre sus depósitos | Capítulo 16 |
+| Sindicatos del sector público | Convenciones colectivas y pluses | Capítulos 11 y 12 |
+
+Los casos no son iguales. Unos son legales y transparentes, como el arancel o la zona franca. Otros están bajo investigación penal, como los contratos viales, y sus acusados conservan la presunción de inocencia. Lo común es el mecanismo: el beneficio llega por una regla del Estado y no por ganar al cliente.
+
+#### Las dos lecturas
+
+Quien defiende estas reglas señala razones concretas: seguridad alimentaria, empleo en zonas rurales, estabilidad del sistema eléctrico, calidad de los servicios profesionales, y un modelo solidario que ha dado cobertura casi universal. Quien las critica señala quién paga: el consumidor, y en mayor proporción el más pobre. El único antes y después completo que el libro encontró es el de las telecomunicaciones, en el capítulo 16.
+
 ## Nota sobre los hechos
 
 Cada cifra lleva su enlace en el párrafo donde aparece. Las consultas se hicieron entre el 11 y el 12 de diciembre de 2026.
@@ -947,6 +1045,7 @@ Cada cifra lleva su enlace en el párrafo donde aparece. Las consultas se hicier
 - **Montos en disputa.** El préstamo finlandés aparece como US$32 millones o US$39,5 millones; el crédito del BCR, como más de US$30 millones o más de US$40 millones.
 - **Gráficos.** Usan solo los años con dato publicado; no se interpolaron valores. La deuda de 2018 varía de 51,6 % a 53,6 % del PIB según la fuente. Los años del gráfico de duración se cuentan desde que el caso se hizo público hasta su cierre, o hasta diciembre de 2026 si sigue abierto. Las cifras de la Fiscalía de 2026 cubren de enero a noviembre.
 - **Presupuestos con autonomía.** Las series del Poder Judicial mezclan proyectos de ley, presupuestos ajustados y cierres de año, según lo que había publicado. El dato de 2021 se obtuvo restando al de 2022 el aumento que informó la Contraloría. No se encontraron series de varios años para el TSE, la Asamblea, la Contraloría, la Defensoría, la CCSS ni las municipalidades. La tabla de transparencia del CICAP no indica su año; por la nota del Poder Judicial corresponde a la medición de 2019. Los análisis de planillas son de 2021 y años cercanos.
+- **Aranceles y aperturas.** Los aranceles por producto provienen de una nota técnica del Banco Central y de notas de prensa sobre estudios de Coprocom y de la OMC, no del arancel vigente consultado línea por línea; los tratados comerciales rebajan varios de ellos para ciertos orígenes. No se verificaron los aranceles actuales de pollo, cerdo y frijol. La detención de la adhesión al Acuerdo Transpacífico se tomó de una sola fuente. La tabla de grupos cercanos al Estado reúne casos de naturaleza distinta, legales unos e investigados otros.
 - **Los 260 incentivos.** El informe de la Contraloría que los enumera no pudo abrirse. El libro nombra más de cien conceptos por otras vías y no afirma que sean los mismos 260. Las fuentes cuentan distinto: 21 o 52 en la CCSS, 5 u 88 en el MEP, 24 o 27 en el INS, según se cuenten tipos o variantes.
 - **Inventarios antiguos.** El conteo de 260 y el de 153 destinos son de 2018; los pluses del Poder Judicial, de 2018; los recargos del MEP, de 2017; las terceras pensiones, de 2022. Varios porcentajes se convirtieron en montos fijos con la Ley 9635, y varias cláusulas de convenciones ya fueron anuladas; se listan para mostrar qué se otorgó y dónde.
 - **Sin confirmar a diciembre de 2026.** El estado de los expedientes 25.797 (exoneraciones), 21.824 (terceras pensiones) y 24.786 (tope a pensiones), y la sentencia de fondo sobre el arroz.

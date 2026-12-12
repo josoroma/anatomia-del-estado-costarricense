@@ -41,7 +41,7 @@ Este libro sigue el dinero del Estado costarricense: de dónde sale, por qué el
 
 Cada cifra lleva su año y su fuente enlazada. Donde un dato no pudo comprobarse, el texto lo dice.
 
-28 capítulos · unas 15.000 palabras · 18 láminas animadas · más de 200 fuentes enlazadas
+30 capítulos · unas 16.500 palabras · 19 láminas animadas · más de 200 fuentes enlazadas
 
 ## Contenido
 
@@ -101,6 +101,11 @@ Novena parte: los presupuestos con autonomía
 
 27. Quiénes son y cuánto reciben
 28. Qué publican sobre su gasto
+
+Décima parte: las barreras
+
+29. Aranceles: quién los paga
+30. Aperturas trabadas y quién está cerca del Estado
 
 Al final, la nota sobre los hechos: qué se leyó directamente, qué viene de prensa y qué no se pudo confirmar.
 

@@ -787,10 +787,17 @@ def fig18():
              0, 110, [0, 25, 50, 75, 100], "Índice de Transparencia del Sector Público", "medición de 2019 · Defensoría y CICAP-UCR", signo=False)
 
 
+def fig19():
+    """Aranceles de importación por producto."""
+    columnas("fig-19-aranceles.svg", 19, "los picos del arancel están en la comida",
+             [("lácteos", 66), ("papa y cebolla", 46), ("azúcar", 45), ("arroz, a 2022", 35), ("agro, promedio", 14.1), ("industria", 5.6)],
+             0, 80, [0, 20, 40, 60, 80], "Aranceles de importación", "porcentaje sobre el valor importado · Banco Central, Coprocom y OMC", signo=False)
+
+
 if __name__ == "__main__":
     portada()
     logo()
     josoroma()
-    for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08, fig09, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18):
+    for f in (fig01, fig02, fig03, fig04, fig05, fig06, fig07, fig08, fig09, fig10, fig11, fig12, fig13, fig14, fig15, fig16, fig17, fig18, fig19):
         f()
     print(f"{len(list(OUT.glob('*.svg')))} archivos SVG en {OUT}")

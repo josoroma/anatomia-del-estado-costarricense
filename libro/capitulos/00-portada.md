@@ -61,4 +61,9 @@ Novena parte: los presupuestos con autonomía
 27. Quiénes son y cuánto reciben
 28. Qué publican sobre su gasto
 
+Décima parte: las barreras
+
+29. Aranceles: quién los paga
+30. Aperturas trabadas y quién está cerca del Estado
+
 Nota sobre los hechos
